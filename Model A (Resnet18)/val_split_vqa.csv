@@ -1,0 +1,871 @@
+img_path,img_name,question,answer,q_lang,bbox_path
+/content/imgs/imgs/xmlab136/source.jpg,xmlab136/source.jpg,What modality is used to take this image?,x-ray,en,/content/imgs/imgs/xmlab136/detection.json
+/content/imgs/imgs/xmlab136/source.jpg,xmlab136/source.jpg,Which part of the body does this image belong to?,chest,en,/content/imgs/imgs/xmlab136/detection.json
+/content/imgs/imgs/xmlab136/source.jpg,xmlab136/source.jpg,What is the largest organ in the picture?,lung,en,/content/imgs/imgs/xmlab136/detection.json
+/content/imgs/imgs/xmlab136/source.jpg,xmlab136/source.jpg,What diseases are included in the picture?,atelectasis,en,/content/imgs/imgs/xmlab136/detection.json
+/content/imgs/imgs/xmlab136/source.jpg,xmlab136/source.jpg,Where is/are the abnormality located?,"left lung, right",en,/content/imgs/imgs/xmlab136/detection.json
+/content/imgs/imgs/xmlab136/source.jpg,xmlab136/source.jpg,Are there abnormalities in this image?,yes,en,/content/imgs/imgs/xmlab136/detection.json
+/content/imgs/imgs/xmlab136/source.jpg,xmlab136/source.jpg,Does the lung look abnormal?,yes,en,/content/imgs/imgs/xmlab136/detection.json
+/content/imgs/imgs/xmlab136/source.jpg,xmlab136/source.jpg,"Which organ is abnormal, heart or lung?",lung,en,/content/imgs/imgs/xmlab136/detection.json
+/content/imgs/imgs/xmlab144/source.jpg,xmlab144/source.jpg,What modality is used to take this image?,x-ray,en,/content/imgs/imgs/xmlab144/detection.json
+/content/imgs/imgs/xmlab144/source.jpg,xmlab144/source.jpg,Which part of the body does this image belong to?,chest,en,/content/imgs/imgs/xmlab144/detection.json
+/content/imgs/imgs/xmlab144/source.jpg,xmlab144/source.jpg,Are there abnormalities in this image?,yes,en,/content/imgs/imgs/xmlab144/detection.json
+/content/imgs/imgs/xmlab144/source.jpg,xmlab144/source.jpg,What is the largest organ in the picture?,lung,en,/content/imgs/imgs/xmlab144/detection.json
+/content/imgs/imgs/xmlab144/source.jpg,xmlab144/source.jpg,What diseases are included in the picture?,nodule,en,/content/imgs/imgs/xmlab144/detection.json
+/content/imgs/imgs/xmlab144/source.jpg,xmlab144/source.jpg,Where is/are the abnormality located?,"left lung, lower right",en,/content/imgs/imgs/xmlab144/detection.json
+/content/imgs/imgs/xmlab144/source.jpg,xmlab144/source.jpg,Is the lung healthy?,no,en,/content/imgs/imgs/xmlab144/detection.json
+/content/imgs/imgs/xmlab144/source.jpg,xmlab144/source.jpg,"Which organ is abnormal, heart or lung?",lung,en,/content/imgs/imgs/xmlab144/detection.json
+/content/imgs/imgs/xmlab145/source.jpg,xmlab145/source.jpg,What modality is used to take this image?,x-ray,en,/content/imgs/imgs/xmlab145/detection.json
+/content/imgs/imgs/xmlab145/source.jpg,xmlab145/source.jpg,Which part of the body does this image belong to?,chest,en,/content/imgs/imgs/xmlab145/detection.json
+/content/imgs/imgs/xmlab145/source.jpg,xmlab145/source.jpg,What is the largest organ in the picture?,lung,en,/content/imgs/imgs/xmlab145/detection.json
+/content/imgs/imgs/xmlab145/source.jpg,xmlab145/source.jpg,What diseases are included in the picture?,nodule,en,/content/imgs/imgs/xmlab145/detection.json
+/content/imgs/imgs/xmlab145/source.jpg,xmlab145/source.jpg,Where is/are the abnormality located?,"left lung, right",en,/content/imgs/imgs/xmlab145/detection.json
+/content/imgs/imgs/xmlab145/source.jpg,xmlab145/source.jpg,Is the lung healthy?,no,en,/content/imgs/imgs/xmlab145/detection.json
+/content/imgs/imgs/xmlab145/source.jpg,xmlab145/source.jpg,Are there abnormalities in this image?,yes,en,/content/imgs/imgs/xmlab145/detection.json
+/content/imgs/imgs/xmlab145/source.jpg,xmlab145/source.jpg,"Which organ is abnormal, heart or lung?",lung,en,/content/imgs/imgs/xmlab145/detection.json
+/content/imgs/imgs/xmlab149/source.jpg,xmlab149/source.jpg,What modality is used to take this image?,x-ray,en,/content/imgs/imgs/xmlab149/detection.json
+/content/imgs/imgs/xmlab149/source.jpg,xmlab149/source.jpg,Which part of the body does this image belong to?,chest,en,/content/imgs/imgs/xmlab149/detection.json
+/content/imgs/imgs/xmlab149/source.jpg,xmlab149/source.jpg,Are there abnormalities in this image?,yes,en,/content/imgs/imgs/xmlab149/detection.json
+/content/imgs/imgs/xmlab149/source.jpg,xmlab149/source.jpg,What is the largest organ in the picture?,lung,en,/content/imgs/imgs/xmlab149/detection.json
+/content/imgs/imgs/xmlab149/source.jpg,xmlab149/source.jpg,What diseases are included in the picture?,pneumonia,en,/content/imgs/imgs/xmlab149/detection.json
+/content/imgs/imgs/xmlab149/source.jpg,xmlab149/source.jpg,Where is/are the abnormality located?,"left lung, right",en,/content/imgs/imgs/xmlab149/detection.json
+/content/imgs/imgs/xmlab149/source.jpg,xmlab149/source.jpg,Is the lung healthy?,no,en,/content/imgs/imgs/xmlab149/detection.json
+/content/imgs/imgs/xmlab149/source.jpg,xmlab149/source.jpg,"Which organ is abnormal, heart or lung?",lung,en,/content/imgs/imgs/xmlab149/detection.json
+/content/imgs/imgs/xmlab150/source.jpg,xmlab150/source.jpg,What modality is used to take this image?,x-ray,en,/content/imgs/imgs/xmlab150/detection.json
+/content/imgs/imgs/xmlab150/source.jpg,xmlab150/source.jpg,Which part of the body does this image belong to?,chest,en,/content/imgs/imgs/xmlab150/detection.json
+/content/imgs/imgs/xmlab150/source.jpg,xmlab150/source.jpg,Are there abnormalities in this image?,yes,en,/content/imgs/imgs/xmlab150/detection.json
+/content/imgs/imgs/xmlab150/source.jpg,xmlab150/source.jpg,What is the largest organ in the picture?,lung,en,/content/imgs/imgs/xmlab150/detection.json
+/content/imgs/imgs/xmlab150/source.jpg,xmlab150/source.jpg,What diseases are included in the picture?,cardiomegaly,en,/content/imgs/imgs/xmlab150/detection.json
+/content/imgs/imgs/xmlab150/source.jpg,xmlab150/source.jpg,Where is/are the abnormality located?,center,en,/content/imgs/imgs/xmlab150/detection.json
+/content/imgs/imgs/xmlab150/source.jpg,xmlab150/source.jpg,"Which organ is abnormal, heart or lung?",heart,en,/content/imgs/imgs/xmlab150/detection.json
+/content/imgs/imgs/xmlab156/source.jpg,xmlab156/source.jpg,What modality is used to take this image?,x-ray,en,/content/imgs/imgs/xmlab156/detection.json
+/content/imgs/imgs/xmlab156/source.jpg,xmlab156/source.jpg,Which part of the body does this image belong to?,chest,en,/content/imgs/imgs/xmlab156/detection.json
+/content/imgs/imgs/xmlab156/source.jpg,xmlab156/source.jpg,Does this image look abnormal?,yes,en,/content/imgs/imgs/xmlab156/detection.json
+/content/imgs/imgs/xmlab156/source.jpg,xmlab156/source.jpg,What is the largest organ in the picture?,lung,en,/content/imgs/imgs/xmlab156/detection.json
+/content/imgs/imgs/xmlab156/source.jpg,xmlab156/source.jpg,Where is/are the abnormality located?,lung,en,/content/imgs/imgs/xmlab156/detection.json
+/content/imgs/imgs/xmlab156/source.jpg,xmlab156/source.jpg,Does the lung look healthy?,no,en,/content/imgs/imgs/xmlab156/detection.json
+/content/imgs/imgs/xmlab156/source.jpg,xmlab156/source.jpg,Are there abnormalities in this image?,yes,en,/content/imgs/imgs/xmlab156/detection.json
+/content/imgs/imgs/xmlab156/source.jpg,xmlab156/source.jpg,"Which organ is abnormal, heart or lung?",lung,en,/content/imgs/imgs/xmlab156/detection.json
+/content/imgs/imgs/xmlab163/source.jpg,xmlab163/source.jpg,What modality is used to take this image?,x-ray,en,/content/imgs/imgs/xmlab163/detection.json
+/content/imgs/imgs/xmlab163/source.jpg,xmlab163/source.jpg,Which part of the body does this image belong to?,chest,en,/content/imgs/imgs/xmlab163/detection.json
+/content/imgs/imgs/xmlab163/source.jpg,xmlab163/source.jpg,Does this image look abnormal?,yes,en,/content/imgs/imgs/xmlab163/detection.json
+/content/imgs/imgs/xmlab163/source.jpg,xmlab163/source.jpg,What is the largest organ in the picture?,lung,en,/content/imgs/imgs/xmlab163/detection.json
+/content/imgs/imgs/xmlab163/source.jpg,xmlab163/source.jpg,What diseases are included in the picture?,pneumothorax,en,/content/imgs/imgs/xmlab163/detection.json
+/content/imgs/imgs/xmlab163/source.jpg,xmlab163/source.jpg,Where is/are the abnormality located?,"left lung, upper right",en,/content/imgs/imgs/xmlab163/detection.json
+/content/imgs/imgs/xmlab163/source.jpg,xmlab163/source.jpg,Is the lung healthy?,no,en,/content/imgs/imgs/xmlab163/detection.json
+/content/imgs/imgs/xmlab163/source.jpg,xmlab163/source.jpg,Are there abnormalities in this image?,yes,en,/content/imgs/imgs/xmlab163/detection.json
+/content/imgs/imgs/xmlab163/source.jpg,xmlab163/source.jpg,"Which organ is abnormal, heart or lung?",heart,en,/content/imgs/imgs/xmlab163/detection.json
+/content/imgs/imgs/xmlab165/source.jpg,xmlab165/source.jpg,What modality is used to take this image?,x-ray,en,/content/imgs/imgs/xmlab165/detection.json
+/content/imgs/imgs/xmlab165/source.jpg,xmlab165/source.jpg,Which part of the body does this image belong to?,chest,en,/content/imgs/imgs/xmlab165/detection.json
+/content/imgs/imgs/xmlab165/source.jpg,xmlab165/source.jpg,Does this image look abnormal?,yes,en,/content/imgs/imgs/xmlab165/detection.json
+/content/imgs/imgs/xmlab165/source.jpg,xmlab165/source.jpg,What is the largest organ in the picture?,lung,en,/content/imgs/imgs/xmlab165/detection.json
+/content/imgs/imgs/xmlab165/source.jpg,xmlab165/source.jpg,What diseases are included in the picture?,mass,en,/content/imgs/imgs/xmlab165/detection.json
+/content/imgs/imgs/xmlab165/source.jpg,xmlab165/source.jpg,Where is/are the abnormality located?,"left lung, right",en,/content/imgs/imgs/xmlab165/detection.json
+/content/imgs/imgs/xmlab165/source.jpg,xmlab165/source.jpg,Is the lung healthy?,no,en,/content/imgs/imgs/xmlab165/detection.json
+/content/imgs/imgs/xmlab165/source.jpg,xmlab165/source.jpg,"Which organ is abnormal, heart or lung?",lung,en,/content/imgs/imgs/xmlab165/detection.json
+/content/imgs/imgs/xmlab180/source.jpg,xmlab180/source.jpg,What modality is used to take this image?,x-ray,en,/content/imgs/imgs/xmlab180/detection.json
+/content/imgs/imgs/xmlab180/source.jpg,xmlab180/source.jpg,Which part of the body does this image belong to?,chest,en,/content/imgs/imgs/xmlab180/detection.json
+/content/imgs/imgs/xmlab180/source.jpg,xmlab180/source.jpg,What is the largest organ in the picture?,lung,en,/content/imgs/imgs/xmlab180/detection.json
+/content/imgs/imgs/xmlab180/source.jpg,xmlab180/source.jpg,What diseases are included in the picture?,nodule,en,/content/imgs/imgs/xmlab180/detection.json
+/content/imgs/imgs/xmlab180/source.jpg,xmlab180/source.jpg,Where is/are the abnormality located?,"right lung, left",en,/content/imgs/imgs/xmlab180/detection.json
+/content/imgs/imgs/xmlab180/source.jpg,xmlab180/source.jpg,Is the lung healthy?,no,en,/content/imgs/imgs/xmlab180/detection.json
+/content/imgs/imgs/xmlab180/source.jpg,xmlab180/source.jpg,Are there abnormalities in this image?,yes,en,/content/imgs/imgs/xmlab180/detection.json
+/content/imgs/imgs/xmlab180/source.jpg,xmlab180/source.jpg,"Which organ is abnormal, heart or lung?",lung,en,/content/imgs/imgs/xmlab180/detection.json
+/content/imgs/imgs/xmlab183/source.jpg,xmlab183/source.jpg,What modality is used to take this image?,x-ray,en,/content/imgs/imgs/xmlab183/detection.json
+/content/imgs/imgs/xmlab183/source.jpg,xmlab183/source.jpg,Which part of the body does this image belong to?,chest,en,/content/imgs/imgs/xmlab183/detection.json
+/content/imgs/imgs/xmlab183/source.jpg,xmlab183/source.jpg,Does this image look abnormal?,yes,en,/content/imgs/imgs/xmlab183/detection.json
+/content/imgs/imgs/xmlab183/source.jpg,xmlab183/source.jpg,What is the largest organ in the picture?,lung,en,/content/imgs/imgs/xmlab183/detection.json
+/content/imgs/imgs/xmlab183/source.jpg,xmlab183/source.jpg,What diseases are included in the picture?,pneumothorax,en,/content/imgs/imgs/xmlab183/detection.json
+/content/imgs/imgs/xmlab183/source.jpg,xmlab183/source.jpg,Where is/are the abnormality located?,"left lung, right",en,/content/imgs/imgs/xmlab183/detection.json
+/content/imgs/imgs/xmlab183/source.jpg,xmlab183/source.jpg,Is the lung healthy?,no,en,/content/imgs/imgs/xmlab183/detection.json
+/content/imgs/imgs/xmlab183/source.jpg,xmlab183/source.jpg,Are there abnormalities in this image?,yes,en,/content/imgs/imgs/xmlab183/detection.json
+/content/imgs/imgs/xmlab183/source.jpg,xmlab183/source.jpg,"Which organ is abnormal, heart or lung?",lung,en,/content/imgs/imgs/xmlab183/detection.json
+/content/imgs/imgs/xmlab302/source.jpg,xmlab302/source.jpg,What imaging modality was used?,x-ray,en,/content/imgs/imgs/xmlab302/detection.json
+/content/imgs/imgs/xmlab302/source.jpg,xmlab302/source.jpg,Is this a transverse plane?,no,en,/content/imgs/imgs/xmlab302/detection.json
+/content/imgs/imgs/xmlab302/source.jpg,xmlab302/source.jpg,Where does the picture show?,chest,en,/content/imgs/imgs/xmlab302/detection.json
+/content/imgs/imgs/xmlab302/source.jpg,xmlab302/source.jpg,"Which side of lung is abnormal in this image,left or right?",left,en,/content/imgs/imgs/xmlab302/detection.json
+/content/imgs/imgs/xmlab302/source.jpg,xmlab302/source.jpg,Where is/are the infiltration located?,lower left lung,en,/content/imgs/imgs/xmlab302/detection.json
+/content/imgs/imgs/xmlab302/source.jpg,xmlab302/source.jpg,What organ system is primarily present in this image?,chest,en,/content/imgs/imgs/xmlab302/detection.json
+/content/imgs/imgs/xmlab302/source.jpg,xmlab302/source.jpg,Is this a study of the chest?,yes,en,/content/imgs/imgs/xmlab302/detection.json
+/content/imgs/imgs/xmlab302/source.jpg,xmlab302/source.jpg,Is the lung abnormal?,yes,en,/content/imgs/imgs/xmlab302/detection.json
+/content/imgs/imgs/xmlab302/source.jpg,xmlab302/source.jpg,What diseases are included in the picture?,pulmonary infiltration,en,/content/imgs/imgs/xmlab302/detection.json
+/content/imgs/imgs/xmlab302/source.jpg,xmlab302/source.jpg,Can infiltration be observed on the upper right lung in this picture?,no,en,/content/imgs/imgs/xmlab302/detection.json
+/content/imgs/imgs/xmlab302/source.jpg,xmlab302/source.jpg,What color does the right lung show in the picture?,black,en,/content/imgs/imgs/xmlab302/detection.json
+/content/imgs/imgs/xmlab302/source.jpg,xmlab302/source.jpg,How many existing lungs in this image?,2,en,/content/imgs/imgs/xmlab302/detection.json
+/content/imgs/imgs/xmlab302/source.jpg,xmlab302/source.jpg,What is the effect of the main organ in this picture?,breathe,en,/content/imgs/imgs/xmlab302/detection.json
+/content/imgs/imgs/xmlab302/source.jpg,xmlab302/source.jpg,Which organs/organ in the picture belong to the respiratory system?,lung,en,/content/imgs/imgs/xmlab302/detection.json
+/content/imgs/imgs/xmlab305/source.jpg,xmlab305/source.jpg,How was this image taken?,x-ray,en,/content/imgs/imgs/xmlab305/detection.json
+/content/imgs/imgs/xmlab305/source.jpg,xmlab305/source.jpg,"Which plane is the image scanned, transverse plane or coronal plane?",coronal plane,en,/content/imgs/imgs/xmlab305/detection.json
+/content/imgs/imgs/xmlab305/source.jpg,xmlab305/source.jpg,Where does the picture show?,chest,en,/content/imgs/imgs/xmlab305/detection.json
+/content/imgs/imgs/xmlab305/source.jpg,xmlab305/source.jpg,Which lobe is normal in this image?,left,en,/content/imgs/imgs/xmlab305/detection.json
+/content/imgs/imgs/xmlab305/source.jpg,xmlab305/source.jpg,Where is/are the pneumonia located?,lower left lung,en,/content/imgs/imgs/xmlab305/detection.json
+/content/imgs/imgs/xmlab305/source.jpg,xmlab305/source.jpg,What is the organ system visualized?,chest,en,/content/imgs/imgs/xmlab305/detection.json
+/content/imgs/imgs/xmlab305/source.jpg,xmlab305/source.jpg,What is the main organ in the image?,lung,en,/content/imgs/imgs/xmlab305/detection.json
+/content/imgs/imgs/xmlab305/source.jpg,xmlab305/source.jpg,What diseases are included in the picture?,pneumonia,en,/content/imgs/imgs/xmlab305/detection.json
+/content/imgs/imgs/xmlab305/source.jpg,xmlab305/source.jpg,Is this image normal?,no,en,/content/imgs/imgs/xmlab305/detection.json
+/content/imgs/imgs/xmlab305/source.jpg,xmlab305/source.jpg,Can pneumonia be observed on the lower right lung in this picture?,no,en,/content/imgs/imgs/xmlab305/detection.json
+/content/imgs/imgs/xmlab305/source.jpg,xmlab305/source.jpg,What color is the lung in the picture?,black,en,/content/imgs/imgs/xmlab305/detection.json
+/content/imgs/imgs/xmlab305/source.jpg,xmlab305/source.jpg,How many existing lungs in this image?,2,en,/content/imgs/imgs/xmlab305/detection.json
+/content/imgs/imgs/xmlab305/source.jpg,xmlab305/source.jpg,What is the function of the main organ in this picture?,breathe,en,/content/imgs/imgs/xmlab305/detection.json
+/content/imgs/imgs/xmlab305/source.jpg,xmlab305/source.jpg,How to treat the disease located on the left of lung in this image?,"medical therapy, supportive therapy",en,/content/imgs/imgs/xmlab305/detection.json
+/content/imgs/imgs/xmlab305/source.jpg,xmlab305/source.jpg,Which organs/organ in the picture belong to the circulatory system?,heart,en,/content/imgs/imgs/xmlab305/detection.json
+/content/imgs/imgs/xmlab306/source.jpg,xmlab306/source.jpg,Is this image taken via CT?,no,en,/content/imgs/imgs/xmlab306/detection.json
+/content/imgs/imgs/xmlab306/source.jpg,xmlab306/source.jpg,Is this a transverse plane?,no,en,/content/imgs/imgs/xmlab306/detection.json
+/content/imgs/imgs/xmlab306/source.jpg,xmlab306/source.jpg,Which part do the organs in this image locate from the aspect of the whole body?,chest,en,/content/imgs/imgs/xmlab306/detection.json
+/content/imgs/imgs/xmlab306/source.jpg,xmlab306/source.jpg,Where is the abnormality in this image?,heart,en,/content/imgs/imgs/xmlab306/detection.json
+/content/imgs/imgs/xmlab306/source.jpg,xmlab306/source.jpg,Where is the cardiomegaly in this image?,heart,en,/content/imgs/imgs/xmlab306/detection.json
+/content/imgs/imgs/xmlab306/source.jpg,xmlab306/source.jpg,Which organs appear in pairs?,lung,en,/content/imgs/imgs/xmlab306/detection.json
+/content/imgs/imgs/xmlab306/source.jpg,xmlab306/source.jpg,What organ system is primarily present in this image?,chest,en,/content/imgs/imgs/xmlab306/detection.json
+/content/imgs/imgs/xmlab306/source.jpg,xmlab306/source.jpg,Is the lung normal appearing?,no,en,/content/imgs/imgs/xmlab306/detection.json
+/content/imgs/imgs/xmlab306/source.jpg,xmlab306/source.jpg,What diseases are included in the picture?,cardiomegaly,en,/content/imgs/imgs/xmlab306/detection.json
+/content/imgs/imgs/xmlab306/source.jpg,xmlab306/source.jpg,Can cardiomegaly be observed on the upper left lung in this picture?,no,en,/content/imgs/imgs/xmlab306/detection.json
+/content/imgs/imgs/xmlab306/source.jpg,xmlab306/source.jpg,What color does the left lung show in the picture?,black,en,/content/imgs/imgs/xmlab306/detection.json
+/content/imgs/imgs/xmlab306/source.jpg,xmlab306/source.jpg,How many lungs are shown in this image?,2,en,/content/imgs/imgs/xmlab306/detection.json
+/content/imgs/imgs/xmlab306/source.jpg,xmlab306/source.jpg,What is the function of the main organ in this picture?,breathe,en,/content/imgs/imgs/xmlab306/detection.json
+/content/imgs/imgs/xmlab306/source.jpg,xmlab306/source.jpg,How to prevent the occurrence of the disease on the heart in this image?,"live healthy, enhance physical fitness",en,/content/imgs/imgs/xmlab306/detection.json
+/content/imgs/imgs/xmlab306/source.jpg,xmlab306/source.jpg,Which organs/organ in the picture belong to the circulatory system?,heart,en,/content/imgs/imgs/xmlab306/detection.json
+/content/imgs/imgs/xmlab308/source.jpg,xmlab308/source.jpg,How was this image taken?,x-ray,en,/content/imgs/imgs/xmlab308/detection.json
+/content/imgs/imgs/xmlab308/source.jpg,xmlab308/source.jpg,"Which plane is the image scanned, transverse plane or coronal plane?",coronal plane,en,/content/imgs/imgs/xmlab308/detection.json
+/content/imgs/imgs/xmlab308/source.jpg,xmlab308/source.jpg,Where does the image represent in the body?,chest,en,/content/imgs/imgs/xmlab308/detection.json
+/content/imgs/imgs/xmlab308/source.jpg,xmlab308/source.jpg,Where is the abnormality in this image?,heart,en,/content/imgs/imgs/xmlab308/detection.json
+/content/imgs/imgs/xmlab308/source.jpg,xmlab308/source.jpg,Where is the cardiomegaly in this image?,heart,en,/content/imgs/imgs/xmlab308/detection.json
+/content/imgs/imgs/xmlab308/source.jpg,xmlab308/source.jpg,Which organ system is imaged?,chest,en,/content/imgs/imgs/xmlab308/detection.json
+/content/imgs/imgs/xmlab308/source.jpg,xmlab308/source.jpg,What organ system is pictured?,chest,en,/content/imgs/imgs/xmlab308/detection.json
+/content/imgs/imgs/xmlab308/source.jpg,xmlab308/source.jpg,Is/Are there abnormalities in the patient's right lung?,no,en,/content/imgs/imgs/xmlab308/detection.json
+/content/imgs/imgs/xmlab308/source.jpg,xmlab308/source.jpg,What disease is/are shown on the heart?,cardiomegaly,en,/content/imgs/imgs/xmlab308/detection.json
+/content/imgs/imgs/xmlab308/source.jpg,xmlab308/source.jpg,Can mass be observed on the lower right lung in this picture?,no,en,/content/imgs/imgs/xmlab308/detection.json
+/content/imgs/imgs/xmlab308/source.jpg,xmlab308/source.jpg,What color does the left lung show in the picture?,black,en,/content/imgs/imgs/xmlab308/detection.json
+/content/imgs/imgs/xmlab308/source.jpg,xmlab308/source.jpg,How many lungs are shown in this image?,2,en,/content/imgs/imgs/xmlab308/detection.json
+/content/imgs/imgs/xmlab308/source.jpg,xmlab308/source.jpg,What is the effect of the main organ in this picture?,breathe,en,/content/imgs/imgs/xmlab308/detection.json
+/content/imgs/imgs/xmlab308/source.jpg,xmlab308/source.jpg,What kind of symptoms will the disease on the heart bring to the patient in this image?,"chest tightness, arrhythmia",en,/content/imgs/imgs/xmlab308/detection.json
+/content/imgs/imgs/xmlab308/source.jpg,xmlab308/source.jpg,Which organs/organ in the picture belong to the circulatory system?,heart,en,/content/imgs/imgs/xmlab308/detection.json
+/content/imgs/imgs/xmlab310/source.jpg,xmlab310/source.jpg,Is this image taken via CT?,no,en,/content/imgs/imgs/xmlab310/detection.json
+/content/imgs/imgs/xmlab310/source.jpg,xmlab310/source.jpg,Is this a transverse section?,no,en,/content/imgs/imgs/xmlab310/detection.json
+/content/imgs/imgs/xmlab310/source.jpg,xmlab310/source.jpg,Which part of the human body is the organ located in the image?,chest,en,/content/imgs/imgs/xmlab310/detection.json
+/content/imgs/imgs/xmlab310/source.jpg,xmlab310/source.jpg,Where is/are the abnormality located in this picture?,right lung,en,/content/imgs/imgs/xmlab310/detection.json
+/content/imgs/imgs/xmlab310/source.jpg,xmlab310/source.jpg,Where is the mass in the lung?,right lung,en,/content/imgs/imgs/xmlab310/detection.json
+/content/imgs/imgs/xmlab310/source.jpg,xmlab310/source.jpg,What is the main organ in the image?,lung,en,/content/imgs/imgs/xmlab310/detection.json
+/content/imgs/imgs/xmlab310/source.jpg,xmlab310/source.jpg,What organ system is pictured?,chest,en,/content/imgs/imgs/xmlab310/detection.json
+/content/imgs/imgs/xmlab310/source.jpg,xmlab310/source.jpg,Is the lung abnormal?,yes,en,/content/imgs/imgs/xmlab310/detection.json
+/content/imgs/imgs/xmlab310/source.jpg,xmlab310/source.jpg,Is the lung normal appearing?,no,en,/content/imgs/imgs/xmlab310/detection.json
+/content/imgs/imgs/xmlab310/source.jpg,xmlab310/source.jpg,Can mass be observed on the upper left lung in this picture?,no,en,/content/imgs/imgs/xmlab310/detection.json
+/content/imgs/imgs/xmlab310/source.jpg,xmlab310/source.jpg,What color does the left lung show in the picture?,black,en,/content/imgs/imgs/xmlab310/detection.json
+/content/imgs/imgs/xmlab310/source.jpg,xmlab310/source.jpg,How many existing heart in this image?,1,en,/content/imgs/imgs/xmlab310/detection.json
+/content/imgs/imgs/xmlab310/source.jpg,xmlab310/source.jpg,How much damage will be caused to the body taking such an image?,a little,en,/content/imgs/imgs/xmlab310/detection.json
+/content/imgs/imgs/xmlab310/source.jpg,xmlab310/source.jpg,What is the main cause of the disease on the right of the lung in the picture?,"pulmonary infection, lung tumor, tuberculosis and other diseases",en,/content/imgs/imgs/xmlab310/detection.json
+/content/imgs/imgs/xmlab310/source.jpg,xmlab310/source.jpg,Which organs/organ is part of the respiratory system in this image?,lung,en,/content/imgs/imgs/xmlab310/detection.json
+/content/imgs/imgs/xmlab321/source.jpg,xmlab321/source.jpg,Is this a X-Ray?,yes,en,/content/imgs/imgs/xmlab321/detection.json
+/content/imgs/imgs/xmlab321/source.jpg,xmlab321/source.jpg,In what plane is this image scanned?,coronal plane,en,/content/imgs/imgs/xmlab321/detection.json
+/content/imgs/imgs/xmlab321/source.jpg,xmlab321/source.jpg,Which part do the organs in this image locate from the aspect of the whole body?,chest,en,/content/imgs/imgs/xmlab321/detection.json
+/content/imgs/imgs/xmlab321/source.jpg,xmlab321/source.jpg,Which lobe is abnormal in this image?,right,en,/content/imgs/imgs/xmlab321/detection.json
+/content/imgs/imgs/xmlab321/source.jpg,xmlab321/source.jpg,Where is the nodule in this image?,lower right lung,en,/content/imgs/imgs/xmlab321/detection.json
+/content/imgs/imgs/xmlab321/source.jpg,xmlab321/source.jpg,Which organs appear in pairs?,lung,en,/content/imgs/imgs/xmlab321/detection.json
+/content/imgs/imgs/xmlab321/source.jpg,xmlab321/source.jpg,What organ system is primarily present in this image?,chest,en,/content/imgs/imgs/xmlab321/detection.json
+/content/imgs/imgs/xmlab321/source.jpg,xmlab321/source.jpg,What disease is/are shown on the right of lung?,pulmonary nodule,en,/content/imgs/imgs/xmlab321/detection.json
+/content/imgs/imgs/xmlab321/source.jpg,xmlab321/source.jpg,Is/Are there abnormalities in the patient's right lung?,yes,en,/content/imgs/imgs/xmlab321/detection.json
+/content/imgs/imgs/xmlab321/source.jpg,xmlab321/source.jpg,Can nodule be observed on the upper left lung in this picture?,no,en,/content/imgs/imgs/xmlab321/detection.json
+/content/imgs/imgs/xmlab321/source.jpg,xmlab321/source.jpg,What color does the left lung show in the picture?,black,en,/content/imgs/imgs/xmlab321/detection.json
+/content/imgs/imgs/xmlab321/source.jpg,xmlab321/source.jpg,How many existing heart in this image?,1,en,/content/imgs/imgs/xmlab321/detection.json
+/content/imgs/imgs/xmlab321/source.jpg,xmlab321/source.jpg,What is the effect of the main organ in this picture?,breathe,en,/content/imgs/imgs/xmlab321/detection.json
+/content/imgs/imgs/xmlab321/source.jpg,xmlab321/source.jpg,How to treat the disease located on the right of lung in this image?,"medical treatment, surgical treatment",en,/content/imgs/imgs/xmlab321/detection.json
+/content/imgs/imgs/xmlab321/source.jpg,xmlab321/source.jpg,Which organs/organ in the picture belong to the circulatory system?,heart,en,/content/imgs/imgs/xmlab321/detection.json
+/content/imgs/imgs/xmlab325/source.jpg,xmlab325/source.jpg,What modality is shown in this image?,x-ray,en,/content/imgs/imgs/xmlab325/detection.json
+/content/imgs/imgs/xmlab325/source.jpg,xmlab325/source.jpg,Is this sagittal plane?,no,en,/content/imgs/imgs/xmlab325/detection.json
+/content/imgs/imgs/xmlab325/source.jpg,xmlab325/source.jpg,Do the organs in the image exist in the pelvic cavity?,no,en,/content/imgs/imgs/xmlab325/detection.json
+/content/imgs/imgs/xmlab325/source.jpg,xmlab325/source.jpg,"Which side of lung is abnormal in this image,left or right?",left,en,/content/imgs/imgs/xmlab325/detection.json
+/content/imgs/imgs/xmlab325/source.jpg,xmlab325/source.jpg,Where is the mass in this image?,left lung,en,/content/imgs/imgs/xmlab325/detection.json
+/content/imgs/imgs/xmlab325/source.jpg,xmlab325/source.jpg,Is this a study of the head?,no,en,/content/imgs/imgs/xmlab325/detection.json
+/content/imgs/imgs/xmlab325/source.jpg,xmlab325/source.jpg,What is the organ system visualized?,chest,en,/content/imgs/imgs/xmlab325/detection.json
+/content/imgs/imgs/xmlab325/source.jpg,xmlab325/source.jpg,What disease is/are shown on the left of lung?,pulmonary mass,en,/content/imgs/imgs/xmlab325/detection.json
+/content/imgs/imgs/xmlab325/source.jpg,xmlab325/source.jpg,Are there abnormalities in this image?,yes,en,/content/imgs/imgs/xmlab325/detection.json
+/content/imgs/imgs/xmlab325/source.jpg,xmlab325/source.jpg,Can mass be observed on the left lung in this picture?,yes,en,/content/imgs/imgs/xmlab325/detection.json
+/content/imgs/imgs/xmlab325/source.jpg,xmlab325/source.jpg,What color does the left lung show in the picture?,black,en,/content/imgs/imgs/xmlab325/detection.json
+/content/imgs/imgs/xmlab325/source.jpg,xmlab325/source.jpg,How many lungs are shown in this image?,2,en,/content/imgs/imgs/xmlab325/detection.json
+/content/imgs/imgs/xmlab325/source.jpg,xmlab325/source.jpg,What is the effect of the main organ in this picture?,breathe,en,/content/imgs/imgs/xmlab325/detection.json
+/content/imgs/imgs/xmlab325/source.jpg,xmlab325/source.jpg,Which organs/organ in the picture belong to the respiratory system?,lung,en,/content/imgs/imgs/xmlab325/detection.json
+/content/imgs/imgs/xmlab331/source.jpg,xmlab331/source.jpg,How was this image taken?,x-ray,en,/content/imgs/imgs/xmlab331/detection.json
+/content/imgs/imgs/xmlab331/source.jpg,xmlab331/source.jpg,Is this a transverse section?,no,en,/content/imgs/imgs/xmlab331/detection.json
+/content/imgs/imgs/xmlab331/source.jpg,xmlab331/source.jpg,Which part do the organs in this image locate from the aspect of the whole body?,chest,en,/content/imgs/imgs/xmlab331/detection.json
+/content/imgs/imgs/xmlab331/source.jpg,xmlab331/source.jpg,Where is the abnormality in this image?,lower left lung,en,/content/imgs/imgs/xmlab331/detection.json
+/content/imgs/imgs/xmlab331/source.jpg,xmlab331/source.jpg,Where is/are the atelectasis located in this image?,lower left lung,en,/content/imgs/imgs/xmlab331/detection.json
+/content/imgs/imgs/xmlab331/source.jpg,xmlab331/source.jpg,Which organ system is imaged?,chest,en,/content/imgs/imgs/xmlab331/detection.json
+/content/imgs/imgs/xmlab331/source.jpg,xmlab331/source.jpg,What is the organ system visualized?,chest,en,/content/imgs/imgs/xmlab331/detection.json
+/content/imgs/imgs/xmlab331/source.jpg,xmlab331/source.jpg,Is/Are there abnormalities in the patient's right lung?,no,en,/content/imgs/imgs/xmlab331/detection.json
+/content/imgs/imgs/xmlab331/source.jpg,xmlab331/source.jpg,Is/Are there abnormalities in the patient's left lung?,yes,en,/content/imgs/imgs/xmlab331/detection.json
+/content/imgs/imgs/xmlab331/source.jpg,xmlab331/source.jpg,Can atelectasis be observed on the lower left lung in this picture?,yes,en,/content/imgs/imgs/xmlab331/detection.json
+/content/imgs/imgs/xmlab331/source.jpg,xmlab331/source.jpg,What color is the lung in the picture?,black,en,/content/imgs/imgs/xmlab331/detection.json
+/content/imgs/imgs/xmlab331/source.jpg,xmlab331/source.jpg,How many organs are there in this image?,2,en,/content/imgs/imgs/xmlab331/detection.json
+/content/imgs/imgs/xmlab331/source.jpg,xmlab331/source.jpg,What can the organ with black color in this image be used for?,breathe,en,/content/imgs/imgs/xmlab331/detection.json
+/content/imgs/imgs/xmlab331/source.jpg,xmlab331/source.jpg,What is the main cause of the disease on the lower left of the lung in the picture?,bronchial obstruction,en,/content/imgs/imgs/xmlab331/detection.json
+/content/imgs/imgs/xmlab331/source.jpg,xmlab331/source.jpg,Which organs/organ is part of the respiratory system in this image?,lung,en,/content/imgs/imgs/xmlab331/detection.json
+/content/imgs/imgs/xmlab346/source.jpg,xmlab346/source.jpg,How was this image taken?,x-ray,en,/content/imgs/imgs/xmlab346/detection.json
+/content/imgs/imgs/xmlab346/source.jpg,xmlab346/source.jpg,What is the scanning plane of this image?,coronal plane,en,/content/imgs/imgs/xmlab346/detection.json
+/content/imgs/imgs/xmlab346/source.jpg,xmlab346/source.jpg,Do the organs in the image exist in the abdomen?,no,en,/content/imgs/imgs/xmlab346/detection.json
+/content/imgs/imgs/xmlab346/source.jpg,xmlab346/source.jpg,Which lobe is normal in this image?,right,en,/content/imgs/imgs/xmlab346/detection.json
+/content/imgs/imgs/xmlab346/source.jpg,xmlab346/source.jpg,Where is the mass in this image?,upper left lung,en,/content/imgs/imgs/xmlab346/detection.json
+/content/imgs/imgs/xmlab346/source.jpg,xmlab346/source.jpg,Which organ system is imaged?,chest,en,/content/imgs/imgs/xmlab346/detection.json
+/content/imgs/imgs/xmlab346/source.jpg,xmlab346/source.jpg,What organ system is pictured?,chest,en,/content/imgs/imgs/xmlab346/detection.json
+/content/imgs/imgs/xmlab346/source.jpg,xmlab346/source.jpg,What diseases are included in the picture?,pulmonary mass,en,/content/imgs/imgs/xmlab346/detection.json
+/content/imgs/imgs/xmlab346/source.jpg,xmlab346/source.jpg,What disease is/are shown on the upper left of lung?,pulmonary mass,en,/content/imgs/imgs/xmlab346/detection.json
+/content/imgs/imgs/xmlab346/source.jpg,xmlab346/source.jpg,Can mass be observed on the lower left lung in this picture?,no,en,/content/imgs/imgs/xmlab346/detection.json
+/content/imgs/imgs/xmlab346/source.jpg,xmlab346/source.jpg,What color does the left lung show in the picture?,black,en,/content/imgs/imgs/xmlab346/detection.json
+/content/imgs/imgs/xmlab346/source.jpg,xmlab346/source.jpg,How many lungs are shown in this image?,2,en,/content/imgs/imgs/xmlab346/detection.json
+/content/imgs/imgs/xmlab346/source.jpg,xmlab346/source.jpg,What is the function of the main organ in this picture?,breathe,en,/content/imgs/imgs/xmlab346/detection.json
+/content/imgs/imgs/xmlab346/source.jpg,xmlab346/source.jpg,How to prevent the occurrence of the disease on the upper left lobe of lung in this image?,keep healthy,en,/content/imgs/imgs/xmlab346/detection.json
+/content/imgs/imgs/xmlab346/source.jpg,xmlab346/source.jpg,Which organs/organ in the picture belong to the circulatory system?,heart,en,/content/imgs/imgs/xmlab346/detection.json
+/content/imgs/imgs/xmlab355/source.jpg,xmlab355/source.jpg,What modality is shown in this image?,x-ray,en,/content/imgs/imgs/xmlab355/detection.json
+/content/imgs/imgs/xmlab355/source.jpg,xmlab355/source.jpg,Is this a transverse section?,no,en,/content/imgs/imgs/xmlab355/detection.json
+/content/imgs/imgs/xmlab355/source.jpg,xmlab355/source.jpg,Do the organs in the image exist in the abdomen?,no,en,/content/imgs/imgs/xmlab355/detection.json
+/content/imgs/imgs/xmlab355/source.jpg,xmlab355/source.jpg,Which side of lung is abnormal in this image?,right,en,/content/imgs/imgs/xmlab355/detection.json
+/content/imgs/imgs/xmlab355/source.jpg,xmlab355/source.jpg,What part of the lung is the atelectasis located in?,lower right lung,en,/content/imgs/imgs/xmlab355/detection.json
+/content/imgs/imgs/xmlab355/source.jpg,xmlab355/source.jpg,Which organ system is imaged?,chest,en,/content/imgs/imgs/xmlab355/detection.json
+/content/imgs/imgs/xmlab355/source.jpg,xmlab355/source.jpg,What organ system is pictured?,chest,en,/content/imgs/imgs/xmlab355/detection.json
+/content/imgs/imgs/xmlab355/source.jpg,xmlab355/source.jpg,Is/Are there abnormalities in the patient's right lung?,yes,en,/content/imgs/imgs/xmlab355/detection.json
+/content/imgs/imgs/xmlab355/source.jpg,xmlab355/source.jpg,Is the lung normal appearing?,no,en,/content/imgs/imgs/xmlab355/detection.json
+/content/imgs/imgs/xmlab355/source.jpg,xmlab355/source.jpg,Can atelectasis be observed on the lower right lung in this picture?,yes,en,/content/imgs/imgs/xmlab355/detection.json
+/content/imgs/imgs/xmlab355/source.jpg,xmlab355/source.jpg,What color does the left lung show in the picture?,black,en,/content/imgs/imgs/xmlab355/detection.json
+/content/imgs/imgs/xmlab355/source.jpg,xmlab355/source.jpg,How many organs are there in this image?,2,en,/content/imgs/imgs/xmlab355/detection.json
+/content/imgs/imgs/xmlab355/source.jpg,xmlab355/source.jpg,What is the effect of the center organ in this picture?,promote blood flow,en,/content/imgs/imgs/xmlab355/detection.json
+/content/imgs/imgs/xmlab355/source.jpg,xmlab355/source.jpg,What kind of symptoms will the disease on the lower right of lung bring to the patient?,"chest tightness, shortness of breath, difficulty breathing, dry cough",en,/content/imgs/imgs/xmlab355/detection.json
+/content/imgs/imgs/xmlab355/source.jpg,xmlab355/source.jpg,Which organs/organ in the picture belong to the respiratory system?,lung,en,/content/imgs/imgs/xmlab355/detection.json
+/content/imgs/imgs/xmlab358/source.jpg,xmlab358/source.jpg,What modality is shown in this image?,x-ray,en,/content/imgs/imgs/xmlab358/detection.json
+/content/imgs/imgs/xmlab358/source.jpg,xmlab358/source.jpg,What scanning plane does this image belong to?,coronal plane,en,/content/imgs/imgs/xmlab358/detection.json
+/content/imgs/imgs/xmlab358/source.jpg,xmlab358/source.jpg,Where does the picture show?,chest,en,/content/imgs/imgs/xmlab358/detection.json
+/content/imgs/imgs/xmlab358/source.jpg,xmlab358/source.jpg,"Which side of lung is abnormal in this image,left or right?",right,en,/content/imgs/imgs/xmlab358/detection.json
+/content/imgs/imgs/xmlab358/source.jpg,xmlab358/source.jpg,Where is the pneumonia in this image?,lower right lung,en,/content/imgs/imgs/xmlab358/detection.json
+/content/imgs/imgs/xmlab358/source.jpg,xmlab358/source.jpg,What organ system is primarily present in this image?,chest,en,/content/imgs/imgs/xmlab358/detection.json
+/content/imgs/imgs/xmlab358/source.jpg,xmlab358/source.jpg,Is this a study of the abdomen?,no,en,/content/imgs/imgs/xmlab358/detection.json
+/content/imgs/imgs/xmlab358/source.jpg,xmlab358/source.jpg,What diseases are included in the picture?,pneumonia,en,/content/imgs/imgs/xmlab358/detection.json
+/content/imgs/imgs/xmlab358/source.jpg,xmlab358/source.jpg,Is the lung healthy?,no,en,/content/imgs/imgs/xmlab358/detection.json
+/content/imgs/imgs/xmlab358/source.jpg,xmlab358/source.jpg,Can pneumonia be observed on the lower right lung in this picture?,yes,en,/content/imgs/imgs/xmlab358/detection.json
+/content/imgs/imgs/xmlab358/source.jpg,xmlab358/source.jpg,What color does the left lung show in the picture?,black,en,/content/imgs/imgs/xmlab358/detection.json
+/content/imgs/imgs/xmlab358/source.jpg,xmlab358/source.jpg,How many existing lungs in this image?,2,en,/content/imgs/imgs/xmlab358/detection.json
+/content/imgs/imgs/xmlab358/source.jpg,xmlab358/source.jpg,What is the function of the main organ in this picture?,breathe,en,/content/imgs/imgs/xmlab358/detection.json
+/content/imgs/imgs/xmlab358/source.jpg,xmlab358/source.jpg,What kind of symptoms will the disease on the lower right of lung bring to the patient?,"cough foamy mucus sputum, dyspnea, cough, chest pain",en,/content/imgs/imgs/xmlab358/detection.json
+/content/imgs/imgs/xmlab358/source.jpg,xmlab358/source.jpg,Which organs/organ in the picture belong to the circulatory system?,heart,en,/content/imgs/imgs/xmlab358/detection.json
+/content/imgs/imgs/xmlab376/source.jpg,xmlab376/source.jpg,How was this image taken?,x-ray,en,/content/imgs/imgs/xmlab376/detection.json
+/content/imgs/imgs/xmlab376/source.jpg,xmlab376/source.jpg,Is this sagittal plane?,no,en,/content/imgs/imgs/xmlab376/detection.json
+/content/imgs/imgs/xmlab376/source.jpg,xmlab376/source.jpg,Which part of the human body is the organ located in the image?,chest,en,/content/imgs/imgs/xmlab376/detection.json
+/content/imgs/imgs/xmlab376/source.jpg,xmlab376/source.jpg,Where is/are the abnormality located in this picture?,lower left lung,en,/content/imgs/imgs/xmlab376/detection.json
+/content/imgs/imgs/xmlab376/source.jpg,xmlab376/source.jpg,What part of the lung is the pneumonia located in?,lower left lung,en,/content/imgs/imgs/xmlab376/detection.json
+/content/imgs/imgs/xmlab376/source.jpg,xmlab376/source.jpg,What is the organ system visualized?,chest,en,/content/imgs/imgs/xmlab376/detection.json
+/content/imgs/imgs/xmlab376/source.jpg,xmlab376/source.jpg,What organ system is primarily present in this image?,chest,en,/content/imgs/imgs/xmlab376/detection.json
+/content/imgs/imgs/xmlab376/source.jpg,xmlab376/source.jpg,Is the lung abnormal?,yes,en,/content/imgs/imgs/xmlab376/detection.json
+/content/imgs/imgs/xmlab376/source.jpg,xmlab376/source.jpg,What disease is/are shown on the lower left of lung?,pneumonia,en,/content/imgs/imgs/xmlab376/detection.json
+/content/imgs/imgs/xmlab376/source.jpg,xmlab376/source.jpg,Can pneumonia be observed on the lower right lung in this picture?,no,en,/content/imgs/imgs/xmlab376/detection.json
+/content/imgs/imgs/xmlab376/source.jpg,xmlab376/source.jpg,What color does the left lung show in the picture?,black,en,/content/imgs/imgs/xmlab376/detection.json
+/content/imgs/imgs/xmlab376/source.jpg,xmlab376/source.jpg,How many organs are there in this image?,2,en,/content/imgs/imgs/xmlab376/detection.json
+/content/imgs/imgs/xmlab376/source.jpg,xmlab376/source.jpg,What is the effect of the center organ in this picture?,promote blood flow,en,/content/imgs/imgs/xmlab376/detection.json
+/content/imgs/imgs/xmlab376/source.jpg,xmlab376/source.jpg,How to treat the disease located on the left of lung in this image?,"medical therapy, supportive therapy",en,/content/imgs/imgs/xmlab376/detection.json
+/content/imgs/imgs/xmlab376/source.jpg,xmlab376/source.jpg,Which organs/organ is part of the circulatory system in this image?,heart,en,/content/imgs/imgs/xmlab376/detection.json
+/content/imgs/imgs/xmlab381/source.jpg,xmlab381/source.jpg,Is this an MRI?,no,en,/content/imgs/imgs/xmlab381/detection.json
+/content/imgs/imgs/xmlab381/source.jpg,xmlab381/source.jpg,Is this a transverse section?,no,en,/content/imgs/imgs/xmlab381/detection.json
+/content/imgs/imgs/xmlab381/source.jpg,xmlab381/source.jpg,Which part do the organs in this image locate from the aspect of the whole body?,chest,en,/content/imgs/imgs/xmlab381/detection.json
+/content/imgs/imgs/xmlab381/source.jpg,xmlab381/source.jpg,Which lobe is normal in this image?,right,en,/content/imgs/imgs/xmlab381/detection.json
+/content/imgs/imgs/xmlab381/source.jpg,xmlab381/source.jpg,What part of the lung is the atelectasis located in?,lower left lung,en,/content/imgs/imgs/xmlab381/detection.json
+/content/imgs/imgs/xmlab381/source.jpg,xmlab381/source.jpg,What organ system is pictured?,chest,en,/content/imgs/imgs/xmlab381/detection.json
+/content/imgs/imgs/xmlab381/source.jpg,xmlab381/source.jpg,Which organs appear in pairs?,lung,en,/content/imgs/imgs/xmlab381/detection.json
+/content/imgs/imgs/xmlab381/source.jpg,xmlab381/source.jpg,Is the lung abnormal?,yes,en,/content/imgs/imgs/xmlab381/detection.json
+/content/imgs/imgs/xmlab381/source.jpg,xmlab381/source.jpg,Does the lung look abnormal?,yes,en,/content/imgs/imgs/xmlab381/detection.json
+/content/imgs/imgs/xmlab381/source.jpg,xmlab381/source.jpg,Can atelectasis be observed on the lower left lung in this picture?,yes,en,/content/imgs/imgs/xmlab381/detection.json
+/content/imgs/imgs/xmlab381/source.jpg,xmlab381/source.jpg,What color does the right lung show in the picture?,black,en,/content/imgs/imgs/xmlab381/detection.json
+/content/imgs/imgs/xmlab381/source.jpg,xmlab381/source.jpg,How many organs are there in this image?,2,en,/content/imgs/imgs/xmlab381/detection.json
+/content/imgs/imgs/xmlab381/source.jpg,xmlab381/source.jpg,What is the effect of the center organ in this picture?,promote blood flow,en,/content/imgs/imgs/xmlab381/detection.json
+/content/imgs/imgs/xmlab381/source.jpg,xmlab381/source.jpg,What is the main cause of the disease on the lower left of the lung in the picture?,bronchial obstruction,en,/content/imgs/imgs/xmlab381/detection.json
+/content/imgs/imgs/xmlab381/source.jpg,xmlab381/source.jpg,Which organs/organ in the picture belong to the circulatory system?,heart,en,/content/imgs/imgs/xmlab381/detection.json
+/content/imgs/imgs/xmlab382/source.jpg,xmlab382/source.jpg,Is this image taken via MRI?,no,en,/content/imgs/imgs/xmlab382/detection.json
+/content/imgs/imgs/xmlab382/source.jpg,xmlab382/source.jpg,In what plane is this image scanned?,coronal plane,en,/content/imgs/imgs/xmlab382/detection.json
+/content/imgs/imgs/xmlab382/source.jpg,xmlab382/source.jpg,Where does the picture show?,chest,en,/content/imgs/imgs/xmlab382/detection.json
+/content/imgs/imgs/xmlab382/source.jpg,xmlab382/source.jpg,Which lobe is normal in this image?,right,en,/content/imgs/imgs/xmlab382/detection.json
+/content/imgs/imgs/xmlab382/source.jpg,xmlab382/source.jpg,Where is the pneumonia?,lower left lung,en,/content/imgs/imgs/xmlab382/detection.json
+/content/imgs/imgs/xmlab382/source.jpg,xmlab382/source.jpg,Which organ system is imaged?,chest,en,/content/imgs/imgs/xmlab382/detection.json
+/content/imgs/imgs/xmlab382/source.jpg,xmlab382/source.jpg,What is the main organ in the image?,lung,en,/content/imgs/imgs/xmlab382/detection.json
+/content/imgs/imgs/xmlab382/source.jpg,xmlab382/source.jpg,What diseases are included in the picture?,pneumonia,en,/content/imgs/imgs/xmlab382/detection.json
+/content/imgs/imgs/xmlab382/source.jpg,xmlab382/source.jpg,Does the lung look abnormal?,yes,en,/content/imgs/imgs/xmlab382/detection.json
+/content/imgs/imgs/xmlab382/source.jpg,xmlab382/source.jpg,Can pneumonia be observed on the upper left lung in this picture?,no,en,/content/imgs/imgs/xmlab382/detection.json
+/content/imgs/imgs/xmlab382/source.jpg,xmlab382/source.jpg,What color is the lung in the picture?,black,en,/content/imgs/imgs/xmlab382/detection.json
+/content/imgs/imgs/xmlab382/source.jpg,xmlab382/source.jpg,How many organs are there in this image?,2,en,/content/imgs/imgs/xmlab382/detection.json
+/content/imgs/imgs/xmlab382/source.jpg,xmlab382/source.jpg,What is the effect of the center organ in this picture?,promote blood flow,en,/content/imgs/imgs/xmlab382/detection.json
+/content/imgs/imgs/xmlab382/source.jpg,xmlab382/source.jpg,How to prevent the occurrence of the disease on the lower left lobe of lung in this image?,"pay attention to prevent cold and keep warm, enhance physical fitness",en,/content/imgs/imgs/xmlab382/detection.json
+/content/imgs/imgs/xmlab382/source.jpg,xmlab382/source.jpg,Which organs/organ in the picture belong to the circulatory system?,heart,en,/content/imgs/imgs/xmlab382/detection.json
+/content/imgs/imgs/xmlab384/source.jpg,xmlab384/source.jpg,Is this image taken via X-Ray?,yes,en,/content/imgs/imgs/xmlab384/detection.json
+/content/imgs/imgs/xmlab384/source.jpg,xmlab384/source.jpg,What scanning plane does this image belong to?,coronal plane,en,/content/imgs/imgs/xmlab384/detection.json
+/content/imgs/imgs/xmlab384/source.jpg,xmlab384/source.jpg,Do the organs in the image exist in the abdomen?,no,en,/content/imgs/imgs/xmlab384/detection.json
+/content/imgs/imgs/xmlab384/source.jpg,xmlab384/source.jpg,Which part of chest is abnormal in this image?,heart,en,/content/imgs/imgs/xmlab384/detection.json
+/content/imgs/imgs/xmlab384/source.jpg,xmlab384/source.jpg,Where is/are the cardiomegaly located in this image?,heart,en,/content/imgs/imgs/xmlab384/detection.json
+/content/imgs/imgs/xmlab384/source.jpg,xmlab384/source.jpg,What organ system is pictured?,chest,en,/content/imgs/imgs/xmlab384/detection.json
+/content/imgs/imgs/xmlab384/source.jpg,xmlab384/source.jpg,What is the main organ in the image?,lung,en,/content/imgs/imgs/xmlab384/detection.json
+/content/imgs/imgs/xmlab384/source.jpg,xmlab384/source.jpg,Does the patient have any abnormalities?,yes,en,/content/imgs/imgs/xmlab384/detection.json
+/content/imgs/imgs/xmlab384/source.jpg,xmlab384/source.jpg,Are there abnormalities in this image?,yes,en,/content/imgs/imgs/xmlab384/detection.json
+/content/imgs/imgs/xmlab384/source.jpg,xmlab384/source.jpg,Can cardiomegaly be observed in this picture?,yes,en,/content/imgs/imgs/xmlab384/detection.json
+/content/imgs/imgs/xmlab384/source.jpg,xmlab384/source.jpg,What color is the lung in the picture?,black,en,/content/imgs/imgs/xmlab384/detection.json
+/content/imgs/imgs/xmlab384/source.jpg,xmlab384/source.jpg,How many organs are there in this image?,2,en,/content/imgs/imgs/xmlab384/detection.json
+/content/imgs/imgs/xmlab384/source.jpg,xmlab384/source.jpg,What is the function of the main organ in this picture?,breathe,en,/content/imgs/imgs/xmlab384/detection.json
+/content/imgs/imgs/xmlab384/source.jpg,xmlab384/source.jpg,How to prevent the occurrence of the disease on the heart in this image?,"live healthy, enhance physical fitness",en,/content/imgs/imgs/xmlab384/detection.json
+/content/imgs/imgs/xmlab384/source.jpg,xmlab384/source.jpg,Which organs/organ is part of the circulatory system in this image?,heart,en,/content/imgs/imgs/xmlab384/detection.json
+/content/imgs/imgs/xmlab389/source.jpg,xmlab389/source.jpg,Is this a X-Ray?,yes,en,/content/imgs/imgs/xmlab389/detection.json
+/content/imgs/imgs/xmlab389/source.jpg,xmlab389/source.jpg,Is this a transverse section?,no,en,/content/imgs/imgs/xmlab389/detection.json
+/content/imgs/imgs/xmlab389/source.jpg,xmlab389/source.jpg,Which part of the body does this image belong to?,chest,en,/content/imgs/imgs/xmlab389/detection.json
+/content/imgs/imgs/xmlab389/source.jpg,xmlab389/source.jpg,Where is the heart in this image?,center,en,/content/imgs/imgs/xmlab389/detection.json
+/content/imgs/imgs/xmlab389/source.jpg,xmlab389/source.jpg,Where is the effusion in the lung?,lower right lung,en,/content/imgs/imgs/xmlab389/detection.json
+/content/imgs/imgs/xmlab389/source.jpg,xmlab389/source.jpg,What organ system is primarily present in this image?,chest,en,/content/imgs/imgs/xmlab389/detection.json
+/content/imgs/imgs/xmlab389/source.jpg,xmlab389/source.jpg,What organ system is pictured?,chest,en,/content/imgs/imgs/xmlab389/detection.json
+/content/imgs/imgs/xmlab389/source.jpg,xmlab389/source.jpg,Is the lung healthy?,no,en,/content/imgs/imgs/xmlab389/detection.json
+/content/imgs/imgs/xmlab389/source.jpg,xmlab389/source.jpg,Is/Are there abnormalities in the patient's right lung?,yes,en,/content/imgs/imgs/xmlab389/detection.json
+/content/imgs/imgs/xmlab389/source.jpg,xmlab389/source.jpg,Can effusion be observed on the lower right lung in this picture?,yes,en,/content/imgs/imgs/xmlab389/detection.json
+/content/imgs/imgs/xmlab389/source.jpg,xmlab389/source.jpg,What color does the right lung show in the picture?,black,en,/content/imgs/imgs/xmlab389/detection.json
+/content/imgs/imgs/xmlab389/source.jpg,xmlab389/source.jpg,How many existing heart in this image?,1,en,/content/imgs/imgs/xmlab389/detection.json
+/content/imgs/imgs/xmlab389/source.jpg,xmlab389/source.jpg,How much damage will be caused to the body taking such an image?,a little,en,/content/imgs/imgs/xmlab389/detection.json
+/content/imgs/imgs/xmlab389/source.jpg,xmlab389/source.jpg,What is the main cause of the disease on the lower right of the lung in the picture?,"inflammation, malignant tumor, trauma, etc",en,/content/imgs/imgs/xmlab389/detection.json
+/content/imgs/imgs/xmlab389/source.jpg,xmlab389/source.jpg,Which organs/organ is part of the respiratory system in this image?,lung,en,/content/imgs/imgs/xmlab389/detection.json
+/content/imgs/imgs/xmlab390/source.jpg,xmlab390/source.jpg,Is this image taken via X-Ray?,yes,en,/content/imgs/imgs/xmlab390/detection.json
+/content/imgs/imgs/xmlab390/source.jpg,xmlab390/source.jpg,Is this a coronal section?,yes,en,/content/imgs/imgs/xmlab390/detection.json
+/content/imgs/imgs/xmlab390/source.jpg,xmlab390/source.jpg,Which part of the body does this image belong to?,chest,en,/content/imgs/imgs/xmlab390/detection.json
+/content/imgs/imgs/xmlab390/source.jpg,xmlab390/source.jpg,Where is the abnormality in this image?,lower right lung,en,/content/imgs/imgs/xmlab390/detection.json
+/content/imgs/imgs/xmlab390/source.jpg,xmlab390/source.jpg,What part of the lung is the effusion located in?,lower right lung,en,/content/imgs/imgs/xmlab390/detection.json
+/content/imgs/imgs/xmlab390/source.jpg,xmlab390/source.jpg,What organ system is pictured?,chest,en,/content/imgs/imgs/xmlab390/detection.json
+/content/imgs/imgs/xmlab390/source.jpg,xmlab390/source.jpg,Is this a study of the head?,no,en,/content/imgs/imgs/xmlab390/detection.json
+/content/imgs/imgs/xmlab390/source.jpg,xmlab390/source.jpg,Are there abnormalities in this image?,yes,en,/content/imgs/imgs/xmlab390/detection.json
+/content/imgs/imgs/xmlab390/source.jpg,xmlab390/source.jpg,What disease is/are shown on the lower right of lung?,pleural effusion,en,/content/imgs/imgs/xmlab390/detection.json
+/content/imgs/imgs/xmlab390/source.jpg,xmlab390/source.jpg,Can effusion be observed on the upper left lung in this picture?,no,en,/content/imgs/imgs/xmlab390/detection.json
+/content/imgs/imgs/xmlab390/source.jpg,xmlab390/source.jpg,What color is the lung in the picture?,black,en,/content/imgs/imgs/xmlab390/detection.json
+/content/imgs/imgs/xmlab390/source.jpg,xmlab390/source.jpg,How many lungs are shown in this image?,2,en,/content/imgs/imgs/xmlab390/detection.json
+/content/imgs/imgs/xmlab390/source.jpg,xmlab390/source.jpg,What can the organ with black color in this image be used for?,breathe,en,/content/imgs/imgs/xmlab390/detection.json
+/content/imgs/imgs/xmlab390/source.jpg,xmlab390/source.jpg,How to treat the disease located on the lower right of lung in this image?,"medical treatment, surgical treatment",en,/content/imgs/imgs/xmlab390/detection.json
+/content/imgs/imgs/xmlab390/source.jpg,xmlab390/source.jpg,Which organs/organ is part of the respiratory system in this image?,lung,en,/content/imgs/imgs/xmlab390/detection.json
+/content/imgs/imgs/xmlab121/source.jpg,xmlab121/source.jpg,How is this picture imaged?,x-ray,zh,/content/imgs/imgs/xmlab121/detection.json
+/content/imgs/imgs/xmlab121/source.jpg,xmlab121/source.jpg,Which part of the body does the area included in the image belong to?,chest,zh,/content/imgs/imgs/xmlab121/detection.json
+/content/imgs/imgs/xmlab121/source.jpg,xmlab121/source.jpg,Are there any anomalies in the picture?,yes,zh,/content/imgs/imgs/xmlab121/detection.json
+/content/imgs/imgs/xmlab121/source.jpg,xmlab121/source.jpg,What is the largest organ in the picture?,lung,zh,/content/imgs/imgs/xmlab121/detection.json
+/content/imgs/imgs/xmlab121/source.jpg,xmlab121/source.jpg,What diseases are included in the picture?,atelectasis,zh,/content/imgs/imgs/xmlab121/detection.json
+/content/imgs/imgs/xmlab121/source.jpg,xmlab121/source.jpg,Where are the abnormal lesions located?,"left lung, lower right",zh,/content/imgs/imgs/xmlab121/detection.json
+/content/imgs/imgs/xmlab121/source.jpg,xmlab121/source.jpg,Are the lungs abnormal?,yes,zh,/content/imgs/imgs/xmlab121/detection.json
+/content/imgs/imgs/xmlab124/source.jpg,xmlab124/source.jpg,How is this picture imaged?,x-ray,zh,/content/imgs/imgs/xmlab124/detection.json
+/content/imgs/imgs/xmlab124/source.jpg,xmlab124/source.jpg,Which part of the body does the area included in the image belong to?,chest,zh,/content/imgs/imgs/xmlab124/detection.json
+/content/imgs/imgs/xmlab124/source.jpg,xmlab124/source.jpg,What is the largest organ in the picture?,lung,zh,/content/imgs/imgs/xmlab124/detection.json
+/content/imgs/imgs/xmlab124/source.jpg,xmlab124/source.jpg,What diseases are included in the picture?,cardiomegaly,zh,/content/imgs/imgs/xmlab124/detection.json
+/content/imgs/imgs/xmlab124/source.jpg,xmlab124/source.jpg,Where are the abnormal lesions located?,central,zh,/content/imgs/imgs/xmlab124/detection.json
+/content/imgs/imgs/xmlab124/source.jpg,xmlab124/source.jpg,Are there any anomalies in the picture?,yes,zh,/content/imgs/imgs/xmlab124/detection.json
+/content/imgs/imgs/xmlab124/source.jpg,xmlab124/source.jpg,Which organ in the picture is abnormal?,heart,zh,/content/imgs/imgs/xmlab124/detection.json
+/content/imgs/imgs/xmlab136/source.jpg,xmlab136/source.jpg,How is this picture imaged?,x-ray,zh,/content/imgs/imgs/xmlab136/detection.json
+/content/imgs/imgs/xmlab136/source.jpg,xmlab136/source.jpg,Which part of the body does the area included in the image belong to?,chest,zh,/content/imgs/imgs/xmlab136/detection.json
+/content/imgs/imgs/xmlab136/source.jpg,xmlab136/source.jpg,What is the largest organ in the picture?,lung,zh,/content/imgs/imgs/xmlab136/detection.json
+/content/imgs/imgs/xmlab136/source.jpg,xmlab136/source.jpg,What diseases are included in the picture?,atelectasis,zh,/content/imgs/imgs/xmlab136/detection.json
+/content/imgs/imgs/xmlab136/source.jpg,xmlab136/source.jpg,Where are the abnormal lesions located?,"left lung, right side",zh,/content/imgs/imgs/xmlab136/detection.json
+/content/imgs/imgs/xmlab136/source.jpg,xmlab136/source.jpg,Are the lungs abnormal?,yes,zh,/content/imgs/imgs/xmlab136/detection.json
+/content/imgs/imgs/xmlab136/source.jpg,xmlab136/source.jpg,Are there any anomalies in the picture?,yes,zh,/content/imgs/imgs/xmlab136/detection.json
+/content/imgs/imgs/xmlab136/source.jpg,xmlab136/source.jpg,Which organ in the picture is abnormal?,lung,zh,/content/imgs/imgs/xmlab136/detection.json
+/content/imgs/imgs/xmlab144/source.jpg,xmlab144/source.jpg,How is this picture imaged?,x-ray,zh,/content/imgs/imgs/xmlab144/detection.json
+/content/imgs/imgs/xmlab144/source.jpg,xmlab144/source.jpg,Which part of the body does the area included in the image belong to?,chest,zh,/content/imgs/imgs/xmlab144/detection.json
+/content/imgs/imgs/xmlab144/source.jpg,xmlab144/source.jpg,What is the largest organ in the picture?,lung,zh,/content/imgs/imgs/xmlab144/detection.json
+/content/imgs/imgs/xmlab144/source.jpg,xmlab144/source.jpg,What diseases are included in the picture?,pulmonary nodules,zh,/content/imgs/imgs/xmlab144/detection.json
+/content/imgs/imgs/xmlab144/source.jpg,xmlab144/source.jpg,Where are the abnormal lesions located?,"left lung, lower right",zh,/content/imgs/imgs/xmlab144/detection.json
+/content/imgs/imgs/xmlab144/source.jpg,xmlab144/source.jpg,Are the lungs abnormal?,yes,zh,/content/imgs/imgs/xmlab144/detection.json
+/content/imgs/imgs/xmlab144/source.jpg,xmlab144/source.jpg,Are there any anomalies in the picture?,yes,zh,/content/imgs/imgs/xmlab144/detection.json
+/content/imgs/imgs/xmlab144/source.jpg,xmlab144/source.jpg,Which organ in the picture is abnormal?,lung,zh,/content/imgs/imgs/xmlab144/detection.json
+/content/imgs/imgs/xmlab145/source.jpg,xmlab145/source.jpg,How is this picture imaged?,x-ray,zh,/content/imgs/imgs/xmlab145/detection.json
+/content/imgs/imgs/xmlab145/source.jpg,xmlab145/source.jpg,Which part of the body does the area included in the image belong to?,chest,zh,/content/imgs/imgs/xmlab145/detection.json
+/content/imgs/imgs/xmlab145/source.jpg,xmlab145/source.jpg,Are there any anomalies in the picture?,yes,zh,/content/imgs/imgs/xmlab145/detection.json
+/content/imgs/imgs/xmlab145/source.jpg,xmlab145/source.jpg,What is the largest organ in the picture?,lung,zh,/content/imgs/imgs/xmlab145/detection.json
+/content/imgs/imgs/xmlab145/source.jpg,xmlab145/source.jpg,What diseases are included in the picture?,pulmonary nodules,zh,/content/imgs/imgs/xmlab145/detection.json
+/content/imgs/imgs/xmlab145/source.jpg,xmlab145/source.jpg,Where are the abnormal lesions located?,"left lung, right side",zh,/content/imgs/imgs/xmlab145/detection.json
+/content/imgs/imgs/xmlab145/source.jpg,xmlab145/source.jpg,Are the lungs abnormal?,yes,zh,/content/imgs/imgs/xmlab145/detection.json
+/content/imgs/imgs/xmlab145/source.jpg,xmlab145/source.jpg,Which organ in the picture is abnormal?,lung,zh,/content/imgs/imgs/xmlab145/detection.json
+/content/imgs/imgs/xmlab150/source.jpg,xmlab150/source.jpg,How is this picture imaged?,x-ray,zh,/content/imgs/imgs/xmlab150/detection.json
+/content/imgs/imgs/xmlab150/source.jpg,xmlab150/source.jpg,Which part of the body does the area included in the image belong to?,chest,zh,/content/imgs/imgs/xmlab150/detection.json
+/content/imgs/imgs/xmlab150/source.jpg,xmlab150/source.jpg,Are there any anomalies in the picture?,yes,zh,/content/imgs/imgs/xmlab150/detection.json
+/content/imgs/imgs/xmlab150/source.jpg,xmlab150/source.jpg,What is the largest organ in the picture?,lung,zh,/content/imgs/imgs/xmlab150/detection.json
+/content/imgs/imgs/xmlab150/source.jpg,xmlab150/source.jpg,What diseases are included in the picture?,cardiomegaly,zh,/content/imgs/imgs/xmlab150/detection.json
+/content/imgs/imgs/xmlab150/source.jpg,xmlab150/source.jpg,Where are the abnormal lesions located?,middle,zh,/content/imgs/imgs/xmlab150/detection.json
+/content/imgs/imgs/xmlab150/source.jpg,xmlab150/source.jpg,Which organ in the picture is abnormal?,heart,zh,/content/imgs/imgs/xmlab150/detection.json
+/content/imgs/imgs/xmlab156/source.jpg,xmlab156/source.jpg,How is this picture imaged?,x-ray,zh,/content/imgs/imgs/xmlab156/detection.json
+/content/imgs/imgs/xmlab156/source.jpg,xmlab156/source.jpg,Which part of the body does the area included in the image belong to?,chest,zh,/content/imgs/imgs/xmlab156/detection.json
+/content/imgs/imgs/xmlab156/source.jpg,xmlab156/source.jpg,Are there any anomalies in the picture?,yes,zh,/content/imgs/imgs/xmlab156/detection.json
+/content/imgs/imgs/xmlab156/source.jpg,xmlab156/source.jpg,What is the largest organ in the picture?,lung,zh,/content/imgs/imgs/xmlab156/detection.json
+/content/imgs/imgs/xmlab156/source.jpg,xmlab156/source.jpg,Where are the abnormal lesions located?,lung,zh,/content/imgs/imgs/xmlab156/detection.json
+/content/imgs/imgs/xmlab156/source.jpg,xmlab156/source.jpg,Are the lungs abnormal?,yes,zh,/content/imgs/imgs/xmlab156/detection.json
+/content/imgs/imgs/xmlab163/source.jpg,xmlab163/source.jpg,How is this picture imaged?,x-ray,zh,/content/imgs/imgs/xmlab163/detection.json
+/content/imgs/imgs/xmlab163/source.jpg,xmlab163/source.jpg,Which part of the body does the area included in the image belong to?,chest,zh,/content/imgs/imgs/xmlab163/detection.json
+/content/imgs/imgs/xmlab163/source.jpg,xmlab163/source.jpg,Does this picture look normal?,abnormal,zh,/content/imgs/imgs/xmlab163/detection.json
+/content/imgs/imgs/xmlab163/source.jpg,xmlab163/source.jpg,What is the largest organ in the picture?,lung,zh,/content/imgs/imgs/xmlab163/detection.json
+/content/imgs/imgs/xmlab163/source.jpg,xmlab163/source.jpg,What diseases are included in the picture?,pneumothorax,zh,/content/imgs/imgs/xmlab163/detection.json
+/content/imgs/imgs/xmlab163/source.jpg,xmlab163/source.jpg,Are the lungs abnormal?,yes,zh,/content/imgs/imgs/xmlab163/detection.json
+/content/imgs/imgs/xmlab163/source.jpg,xmlab163/source.jpg,"Which is abnormal, the lungs or the heart?",lung,zh,/content/imgs/imgs/xmlab163/detection.json
+/content/imgs/imgs/xmlab165/source.jpg,xmlab165/source.jpg,How is this picture imaged?,x-ray,zh,/content/imgs/imgs/xmlab165/detection.json
+/content/imgs/imgs/xmlab165/source.jpg,xmlab165/source.jpg,Which part of the body does the area included in the image belong to?,chest,zh,/content/imgs/imgs/xmlab165/detection.json
+/content/imgs/imgs/xmlab165/source.jpg,xmlab165/source.jpg,Does this picture look normal?,no,zh,/content/imgs/imgs/xmlab165/detection.json
+/content/imgs/imgs/xmlab165/source.jpg,xmlab165/source.jpg,What is the largest organ in the picture?,lung,zh,/content/imgs/imgs/xmlab165/detection.json
+/content/imgs/imgs/xmlab165/source.jpg,xmlab165/source.jpg,What diseases are included in the picture?,lung mass,zh,/content/imgs/imgs/xmlab165/detection.json
+/content/imgs/imgs/xmlab165/source.jpg,xmlab165/source.jpg,Where are the abnormal lesions located?,"left lung, right side",zh,/content/imgs/imgs/xmlab165/detection.json
+/content/imgs/imgs/xmlab165/source.jpg,xmlab165/source.jpg,Are the lungs healthy?,no,zh,/content/imgs/imgs/xmlab165/detection.json
+/content/imgs/imgs/xmlab165/source.jpg,xmlab165/source.jpg,"Which is abnormal, the lungs or the heart?",lung,zh,/content/imgs/imgs/xmlab165/detection.json
+/content/imgs/imgs/xmlab169/source.jpg,xmlab169/source.jpg,How is this picture imaged?,x-ray,zh,/content/imgs/imgs/xmlab169/detection.json
+/content/imgs/imgs/xmlab169/source.jpg,xmlab169/source.jpg,Which part of the body does the area included in the image belong to?,chest,zh,/content/imgs/imgs/xmlab169/detection.json
+/content/imgs/imgs/xmlab169/source.jpg,xmlab169/source.jpg,Does this picture look normal?,abnormal,zh,/content/imgs/imgs/xmlab169/detection.json
+/content/imgs/imgs/xmlab169/source.jpg,xmlab169/source.jpg,What is the largest organ in the picture?,lung,zh,/content/imgs/imgs/xmlab169/detection.json
+/content/imgs/imgs/xmlab169/source.jpg,xmlab169/source.jpg,What diseases are included in the picture?,atelectasis,zh,/content/imgs/imgs/xmlab169/detection.json
+/content/imgs/imgs/xmlab169/source.jpg,xmlab169/source.jpg,Where are the abnormal lesions located?,"right lung, lower left",zh,/content/imgs/imgs/xmlab169/detection.json
+/content/imgs/imgs/xmlab169/source.jpg,xmlab169/source.jpg,Are the lungs abnormal?,yes,zh,/content/imgs/imgs/xmlab169/detection.json
+/content/imgs/imgs/xmlab169/source.jpg,xmlab169/source.jpg,"Which is abnormal, the lungs or the heart?",lung,zh,/content/imgs/imgs/xmlab169/detection.json
+/content/imgs/imgs/xmlab183/source.jpg,xmlab183/source.jpg,How is this picture imaged?,x-ray,zh,/content/imgs/imgs/xmlab183/detection.json
+/content/imgs/imgs/xmlab183/source.jpg,xmlab183/source.jpg,Which part of the body does the area included in the image belong to?,chest,zh,/content/imgs/imgs/xmlab183/detection.json
+/content/imgs/imgs/xmlab183/source.jpg,xmlab183/source.jpg,Does this picture look normal?,no,zh,/content/imgs/imgs/xmlab183/detection.json
+/content/imgs/imgs/xmlab183/source.jpg,xmlab183/source.jpg,What is the largest organ in the picture?,lung,zh,/content/imgs/imgs/xmlab183/detection.json
+/content/imgs/imgs/xmlab183/source.jpg,xmlab183/source.jpg,What diseases are included in the picture?,pneumothorax,zh,/content/imgs/imgs/xmlab183/detection.json
+/content/imgs/imgs/xmlab183/source.jpg,xmlab183/source.jpg,Where are the abnormal lesions located?,"left lung, right side",zh,/content/imgs/imgs/xmlab183/detection.json
+/content/imgs/imgs/xmlab183/source.jpg,xmlab183/source.jpg,Are the lungs abnormal?,yes,zh,/content/imgs/imgs/xmlab183/detection.json
+/content/imgs/imgs/xmlab183/source.jpg,xmlab183/source.jpg,"Which is abnormal, the lungs or the heart?",lung,zh,/content/imgs/imgs/xmlab183/detection.json
+/content/imgs/imgs/xmlab302/source.jpg,xmlab302/source.jpg,What imaging modality was used for this image?,x-ray,zh,/content/imgs/imgs/xmlab302/detection.json
+/content/imgs/imgs/xmlab302/source.jpg,xmlab302/source.jpg,In which plane was this image scanned?,coronal plane,zh,/content/imgs/imgs/xmlab302/detection.json
+/content/imgs/imgs/xmlab302/source.jpg,xmlab302/source.jpg,Where is the image displayed?,chest,zh,/content/imgs/imgs/xmlab302/detection.json
+/content/imgs/imgs/xmlab302/source.jpg,xmlab302/source.jpg,Where is the heart in the picture?,center,zh,/content/imgs/imgs/xmlab302/detection.json
+/content/imgs/imgs/xmlab302/source.jpg,xmlab302/source.jpg,In which part of the lung is the infiltrate located?,left lower lung,zh,/content/imgs/imgs/xmlab302/detection.json
+/content/imgs/imgs/xmlab302/source.jpg,xmlab302/source.jpg,Is this image about the chest?,yes,zh,/content/imgs/imgs/xmlab302/detection.json
+/content/imgs/imgs/xmlab302/source.jpg,xmlab302/source.jpg,What organ system is shown in the picture?,chest,zh,/content/imgs/imgs/xmlab302/detection.json
+/content/imgs/imgs/xmlab302/source.jpg,xmlab302/source.jpg,Does the patient have any abnormalities?,yes,zh,/content/imgs/imgs/xmlab302/detection.json
+/content/imgs/imgs/xmlab302/source.jpg,xmlab302/source.jpg,Is there anything unusual about this image?,yes,zh,/content/imgs/imgs/xmlab302/detection.json
+/content/imgs/imgs/xmlab302/source.jpg,xmlab302/source.jpg,"In this image, can infiltrates be observed in the left upper lung?",no,zh,/content/imgs/imgs/xmlab302/detection.json
+/content/imgs/imgs/xmlab302/source.jpg,xmlab302/source.jpg,What color is the left lung shown in the picture?,black,zh,/content/imgs/imgs/xmlab302/detection.json
+/content/imgs/imgs/xmlab302/source.jpg,xmlab302/source.jpg,How many lungs are shown in the diagram?,2,zh,/content/imgs/imgs/xmlab302/detection.json
+/content/imgs/imgs/xmlab302/source.jpg,xmlab302/source.jpg,What is the function of the major organs in this photo?,breathe,zh,/content/imgs/imgs/xmlab302/detection.json
+/content/imgs/imgs/xmlab302/source.jpg,xmlab302/source.jpg,What symptoms does the disease in the lower left lung in the picture cause to the patient?,"chest pain, cough, expectoration",zh,/content/imgs/imgs/xmlab302/detection.json
+/content/imgs/imgs/xmlab302/source.jpg,xmlab302/source.jpg,Which organ in the picture belongs to the respiratory system?,lung,zh,/content/imgs/imgs/xmlab302/detection.json
+/content/imgs/imgs/xmlab305/source.jpg,xmlab305/source.jpg,How was this photo taken?,x-ray,zh,/content/imgs/imgs/xmlab305/detection.json
+/content/imgs/imgs/xmlab305/source.jpg,xmlab305/source.jpg,Is this a cross section?,no,zh,/content/imgs/imgs/xmlab305/detection.json
+/content/imgs/imgs/xmlab305/source.jpg,xmlab305/source.jpg,"From the perspective of the entire body, where are the organs in this image located?",chest,zh,/content/imgs/imgs/xmlab305/detection.json
+/content/imgs/imgs/xmlab305/source.jpg,xmlab305/source.jpg,Where is the abnormal location in the picture?,left lower lung,zh,/content/imgs/imgs/xmlab305/detection.json
+/content/imgs/imgs/xmlab305/source.jpg,xmlab305/source.jpg,Where is pneumonia located in the lungs?,left lower lung,zh,/content/imgs/imgs/xmlab305/detection.json
+/content/imgs/imgs/xmlab305/source.jpg,xmlab305/source.jpg,Is this image about the ribcage?,yes,zh,/content/imgs/imgs/xmlab305/detection.json
+/content/imgs/imgs/xmlab305/source.jpg,xmlab305/source.jpg,What are the main organs in the image?,lung,zh,/content/imgs/imgs/xmlab305/detection.json
+/content/imgs/imgs/xmlab305/source.jpg,xmlab305/source.jpg,Do your lungs look abnormal?,yes,zh,/content/imgs/imgs/xmlab305/detection.json
+/content/imgs/imgs/xmlab305/source.jpg,xmlab305/source.jpg,Are the lungs healthy?,no,zh,/content/imgs/imgs/xmlab305/detection.json
+/content/imgs/imgs/xmlab305/source.jpg,xmlab305/source.jpg,"In this picture, can pneumonia be observed in the left upper lung?",no,zh,/content/imgs/imgs/xmlab305/detection.json
+/content/imgs/imgs/xmlab305/source.jpg,xmlab305/source.jpg,What color is the right lung shown in the picture?,black,zh,/content/imgs/imgs/xmlab305/detection.json
+/content/imgs/imgs/xmlab305/source.jpg,xmlab305/source.jpg,How many lungs are there in the picture?,2,zh,/content/imgs/imgs/xmlab305/detection.json
+/content/imgs/imgs/xmlab305/source.jpg,xmlab305/source.jpg,What is the function of the major organs in this photo?,breathe,zh,/content/imgs/imgs/xmlab305/detection.json
+/content/imgs/imgs/xmlab305/source.jpg,xmlab305/source.jpg,What symptoms does the disease in the lower left lung in the picture cause to the patient?,"coughing up frothy mucus sputum, difficulty breathing, coughing, chest pain",zh,/content/imgs/imgs/xmlab305/detection.json
+/content/imgs/imgs/xmlab305/source.jpg,xmlab305/source.jpg,Which organ in the picture belongs to the respiratory system?,lung,zh,/content/imgs/imgs/xmlab305/detection.json
+/content/imgs/imgs/xmlab306/source.jpg,xmlab306/source.jpg,What type of medical image is this?,x-ray,zh,/content/imgs/imgs/xmlab306/detection.json
+/content/imgs/imgs/xmlab306/source.jpg,xmlab306/source.jpg,In which plane was this image scanned?,coronal plane,zh,/content/imgs/imgs/xmlab306/detection.json
+/content/imgs/imgs/xmlab306/source.jpg,xmlab306/source.jpg,Are the organs in the image present in the chest cavity?,yes,zh,/content/imgs/imgs/xmlab306/detection.json
+/content/imgs/imgs/xmlab306/source.jpg,xmlab306/source.jpg,Where is the abnormal location in the picture?,heart,zh,/content/imgs/imgs/xmlab306/detection.json
+/content/imgs/imgs/xmlab306/source.jpg,xmlab306/source.jpg,Where in the picture is cardiac hypertrophy located?,heart,zh,/content/imgs/imgs/xmlab306/detection.json
+/content/imgs/imgs/xmlab306/source.jpg,xmlab306/source.jpg,Which organ appears in a pair in the picture?,lung,zh,/content/imgs/imgs/xmlab306/detection.json
+/content/imgs/imgs/xmlab306/source.jpg,xmlab306/source.jpg,What are the main organs in the image?,lung,zh,/content/imgs/imgs/xmlab306/detection.json
+/content/imgs/imgs/xmlab306/source.jpg,xmlab306/source.jpg,Does the patient have any abnormalities?,yes,zh,/content/imgs/imgs/xmlab306/detection.json
+/content/imgs/imgs/xmlab306/source.jpg,xmlab306/source.jpg,What disease does the patient in the picture have?,atelectasis,zh,/content/imgs/imgs/xmlab306/detection.json
+/content/imgs/imgs/xmlab306/source.jpg,xmlab306/source.jpg,"In this picture, can cardiac hypertrophy be observed in the left lower lung?",no,zh,/content/imgs/imgs/xmlab306/detection.json
+/content/imgs/imgs/xmlab306/source.jpg,xmlab306/source.jpg,What color is the left lung shown in the picture?,black,zh,/content/imgs/imgs/xmlab306/detection.json
+/content/imgs/imgs/xmlab306/source.jpg,xmlab306/source.jpg,How many lungs are there in the picture?,2,zh,/content/imgs/imgs/xmlab306/detection.json
+/content/imgs/imgs/xmlab306/source.jpg,xmlab306/source.jpg,What can the black organs in this picture be used for?,breathe,zh,/content/imgs/imgs/xmlab306/detection.json
+/content/imgs/imgs/xmlab306/source.jpg,xmlab306/source.jpg,What symptoms does the heart disease in the picture cause to the patient?,"chest tightness, arrhythmia",zh,/content/imgs/imgs/xmlab306/detection.json
+/content/imgs/imgs/xmlab306/source.jpg,xmlab306/source.jpg,Which organ in the picture belongs to the circulatory system?,heart,zh,/content/imgs/imgs/xmlab306/detection.json
+/content/imgs/imgs/xmlab308/source.jpg,xmlab308/source.jpg,Is this an MRI scan?,no,zh,/content/imgs/imgs/xmlab308/detection.json
+/content/imgs/imgs/xmlab308/source.jpg,xmlab308/source.jpg,Is this a cross section?,no,zh,/content/imgs/imgs/xmlab308/detection.json
+/content/imgs/imgs/xmlab308/source.jpg,xmlab308/source.jpg,"From the perspective of the entire body, where are the organs in this image located?",chest,zh,/content/imgs/imgs/xmlab308/detection.json
+/content/imgs/imgs/xmlab308/source.jpg,xmlab308/source.jpg,Where is the abnormal location in the picture?,heart,zh,/content/imgs/imgs/xmlab308/detection.json
+/content/imgs/imgs/xmlab308/source.jpg,xmlab308/source.jpg,In which part of the body in the picture is cardiac hypertrophy located?,heart,zh,/content/imgs/imgs/xmlab308/detection.json
+/content/imgs/imgs/xmlab308/source.jpg,xmlab308/source.jpg,Which organ appears in a pair in the picture?,lung,zh,/content/imgs/imgs/xmlab308/detection.json
+/content/imgs/imgs/xmlab308/source.jpg,xmlab308/source.jpg,What are the major organ systems in the image?,chest,zh,/content/imgs/imgs/xmlab308/detection.json
+/content/imgs/imgs/xmlab308/source.jpg,xmlab308/source.jpg,Do your lungs look abnormal?,yes,zh,/content/imgs/imgs/xmlab308/detection.json
+/content/imgs/imgs/xmlab308/source.jpg,xmlab308/source.jpg,Is this picture normal?,no,zh,/content/imgs/imgs/xmlab308/detection.json
+/content/imgs/imgs/xmlab308/source.jpg,xmlab308/source.jpg,"In this image, can a mass be observed in the right upper lung?",no,zh,/content/imgs/imgs/xmlab308/detection.json
+/content/imgs/imgs/xmlab308/source.jpg,xmlab308/source.jpg,What color are the lungs in the picture?,black,zh,/content/imgs/imgs/xmlab308/detection.json
+/content/imgs/imgs/xmlab308/source.jpg,xmlab308/source.jpg,How many organs are there in the picture?,2,zh,/content/imgs/imgs/xmlab308/detection.json
+/content/imgs/imgs/xmlab308/source.jpg,xmlab308/source.jpg,What can the black organs in this picture be used for?,breathe,zh,/content/imgs/imgs/xmlab308/detection.json
+/content/imgs/imgs/xmlab308/source.jpg,xmlab308/source.jpg,What symptoms does the heart disease in the picture cause to the patient?,"chest tightness, arrhythmia",zh,/content/imgs/imgs/xmlab308/detection.json
+/content/imgs/imgs/xmlab308/source.jpg,xmlab308/source.jpg,Which organ in the picture belongs to the respiratory system?,lung,zh,/content/imgs/imgs/xmlab308/detection.json
+/content/imgs/imgs/xmlab320/source.jpg,xmlab320/source.jpg,What type of medical image is this?,x-ray,zh,/content/imgs/imgs/xmlab320/detection.json
+/content/imgs/imgs/xmlab320/source.jpg,xmlab320/source.jpg,Is this the sagittal plane?,no,zh,/content/imgs/imgs/xmlab320/detection.json
+/content/imgs/imgs/xmlab320/source.jpg,xmlab320/source.jpg,Are the organs in the image present in the chest cavity?,yes,zh,/content/imgs/imgs/xmlab320/detection.json
+/content/imgs/imgs/xmlab320/source.jpg,xmlab320/source.jpg,Where is the abnormal location in the picture?,heart,zh,/content/imgs/imgs/xmlab320/detection.json
+/content/imgs/imgs/xmlab320/source.jpg,xmlab320/source.jpg,Where in the picture is cardiac hypertrophy located?,heart,zh,/content/imgs/imgs/xmlab320/detection.json
+/content/imgs/imgs/xmlab320/source.jpg,xmlab320/source.jpg,What are the major organ systems in the image?,chest,zh,/content/imgs/imgs/xmlab320/detection.json
+/content/imgs/imgs/xmlab320/source.jpg,xmlab320/source.jpg,What are the main organs in the image?,lung,zh,/content/imgs/imgs/xmlab320/detection.json
+/content/imgs/imgs/xmlab320/source.jpg,xmlab320/source.jpg,What diseases are included in the picture?,cardiomegaly,zh,/content/imgs/imgs/xmlab320/detection.json
+/content/imgs/imgs/xmlab320/source.jpg,xmlab320/source.jpg,Does the patient have any abnormalities?,yes,zh,/content/imgs/imgs/xmlab320/detection.json
+/content/imgs/imgs/xmlab320/source.jpg,xmlab320/source.jpg,"In this image, can cardiac hypertrophy be observed?",yes,zh,/content/imgs/imgs/xmlab320/detection.json
+/content/imgs/imgs/xmlab320/source.jpg,xmlab320/source.jpg,What color is the right lung shown in the picture?,black,zh,/content/imgs/imgs/xmlab320/detection.json
+/content/imgs/imgs/xmlab320/source.jpg,xmlab320/source.jpg,How many hearts are there in the picture?,1,zh,/content/imgs/imgs/xmlab320/detection.json
+/content/imgs/imgs/xmlab320/source.jpg,xmlab320/source.jpg,What can the black organs in this picture be used for?,breathe,zh,/content/imgs/imgs/xmlab320/detection.json
+/content/imgs/imgs/xmlab320/source.jpg,xmlab320/source.jpg,What are the main causes of heart disease in the picture?,"hypertension, dilated cardiomyopathy",zh,/content/imgs/imgs/xmlab320/detection.json
+/content/imgs/imgs/xmlab320/source.jpg,xmlab320/source.jpg,Which organ in the picture belongs to the circulatory system?,heart,zh,/content/imgs/imgs/xmlab320/detection.json
+/content/imgs/imgs/xmlab325/source.jpg,xmlab325/source.jpg,Was this image taken via NMR?,no,zh,/content/imgs/imgs/xmlab325/detection.json
+/content/imgs/imgs/xmlab325/source.jpg,xmlab325/source.jpg,Is this the coronal plane?,yes,zh,/content/imgs/imgs/xmlab325/detection.json
+/content/imgs/imgs/xmlab325/source.jpg,xmlab325/source.jpg,"From the perspective of the entire body, where are the organs in this image located?",chest,zh,/content/imgs/imgs/xmlab325/detection.json
+/content/imgs/imgs/xmlab325/source.jpg,xmlab325/source.jpg,Where is the heart in the picture?,center,zh,/content/imgs/imgs/xmlab325/detection.json
+/content/imgs/imgs/xmlab325/source.jpg,xmlab325/source.jpg,Where is the mass in the lung located in the picture?,left lung,zh,/content/imgs/imgs/xmlab325/detection.json
+/content/imgs/imgs/xmlab325/source.jpg,xmlab325/source.jpg,What are the major organ systems in the image?,chest,zh,/content/imgs/imgs/xmlab325/detection.json
+/content/imgs/imgs/xmlab325/source.jpg,xmlab325/source.jpg,What organ system is shown in the picture?,chest,zh,/content/imgs/imgs/xmlab325/detection.json
+/content/imgs/imgs/xmlab325/source.jpg,xmlab325/source.jpg,Is this picture normal?,no,zh,/content/imgs/imgs/xmlab325/detection.json
+/content/imgs/imgs/xmlab325/source.jpg,xmlab325/source.jpg,What is the disease on the left side of the lung?,lung mass,zh,/content/imgs/imgs/xmlab325/detection.json
+/content/imgs/imgs/xmlab325/source.jpg,xmlab325/source.jpg,"In this image, can a mass be observed in the right upper lung?",no,zh,/content/imgs/imgs/xmlab325/detection.json
+/content/imgs/imgs/xmlab325/source.jpg,xmlab325/source.jpg,What color is the left lung shown in the picture?,black,zh,/content/imgs/imgs/xmlab325/detection.json
+/content/imgs/imgs/xmlab325/source.jpg,xmlab325/source.jpg,How many hearts are there in the picture?,1,zh,/content/imgs/imgs/xmlab325/detection.json
+/content/imgs/imgs/xmlab325/source.jpg,xmlab325/source.jpg,How harmful would it be to the body to take an image like this?,less,zh,/content/imgs/imgs/xmlab325/detection.json
+/content/imgs/imgs/xmlab325/source.jpg,xmlab325/source.jpg,Which organ in the picture belongs to the circulatory system?,heart,zh,/content/imgs/imgs/xmlab325/detection.json
+/content/imgs/imgs/xmlab330/source.jpg,xmlab330/source.jpg,Is this an MRI scan?,no,zh,/content/imgs/imgs/xmlab330/detection.json
+/content/imgs/imgs/xmlab330/source.jpg,xmlab330/source.jpg,Is this a cross section?,no,zh,/content/imgs/imgs/xmlab330/detection.json
+/content/imgs/imgs/xmlab330/source.jpg,xmlab330/source.jpg,Are the organs in the image present in the chest cavity?,yes,zh,/content/imgs/imgs/xmlab330/detection.json
+/content/imgs/imgs/xmlab330/source.jpg,xmlab330/source.jpg,"Which side of the lung is abnormal in the picture, the left or the right?",right,zh,/content/imgs/imgs/xmlab330/detection.json
+/content/imgs/imgs/xmlab330/source.jpg,xmlab330/source.jpg,Where is the mass in the lung located in the picture?,right,zh,/content/imgs/imgs/xmlab330/detection.json
+/content/imgs/imgs/xmlab330/source.jpg,xmlab330/source.jpg,What are the major organ systems in the image?,chest,zh,/content/imgs/imgs/xmlab330/detection.json
+/content/imgs/imgs/xmlab330/source.jpg,xmlab330/source.jpg,Is this image about the neck?,no,zh,/content/imgs/imgs/xmlab330/detection.json
+/content/imgs/imgs/xmlab330/source.jpg,xmlab330/source.jpg,Are the lungs abnormal?,yes,zh,/content/imgs/imgs/xmlab330/detection.json
+/content/imgs/imgs/xmlab330/source.jpg,xmlab330/source.jpg,Is there any abnormality in the patient's right lung?,yes,zh,/content/imgs/imgs/xmlab330/detection.json
+/content/imgs/imgs/xmlab330/source.jpg,xmlab330/source.jpg,"In this image, can a mass be observed in the left lower lung?",no,zh,/content/imgs/imgs/xmlab330/detection.json
+/content/imgs/imgs/xmlab330/source.jpg,xmlab330/source.jpg,What color is the left lung shown in the picture?,black,zh,/content/imgs/imgs/xmlab330/detection.json
+/content/imgs/imgs/xmlab330/source.jpg,xmlab330/source.jpg,How many lungs are shown in the diagram?,2,zh,/content/imgs/imgs/xmlab330/detection.json
+/content/imgs/imgs/xmlab330/source.jpg,xmlab330/source.jpg,What is the function of the major organs in this photo?,breathe,zh,/content/imgs/imgs/xmlab330/detection.json
+/content/imgs/imgs/xmlab330/source.jpg,xmlab330/source.jpg,What symptoms will the disease in the right lung in the picture bring to the patient?,"difficulty breathing, coughing up blood, chest pain",zh,/content/imgs/imgs/xmlab330/detection.json
+/content/imgs/imgs/xmlab330/source.jpg,xmlab330/source.jpg,Which organ in the picture belongs to the circulatory system?,heart,zh,/content/imgs/imgs/xmlab330/detection.json
+/content/imgs/imgs/xmlab331/source.jpg,xmlab331/source.jpg,How was this photo taken?,x-ray,zh,/content/imgs/imgs/xmlab331/detection.json
+/content/imgs/imgs/xmlab331/source.jpg,xmlab331/source.jpg,Is this the coronal plane?,yes,zh,/content/imgs/imgs/xmlab331/detection.json
+/content/imgs/imgs/xmlab331/source.jpg,xmlab331/source.jpg,In which part of the body are the organs in the picture located?,chest,zh,/content/imgs/imgs/xmlab331/detection.json
+/content/imgs/imgs/xmlab331/source.jpg,xmlab331/source.jpg,"Which side of the lung is abnormal in the picture, the left or the right?",left,zh,/content/imgs/imgs/xmlab331/detection.json
+/content/imgs/imgs/xmlab331/source.jpg,xmlab331/source.jpg,In which part of the lung is atelectasis located in the picture?,left lower lung,zh,/content/imgs/imgs/xmlab331/detection.json
+/content/imgs/imgs/xmlab331/source.jpg,xmlab331/source.jpg,What are the major organ systems in the image?,chest,zh,/content/imgs/imgs/xmlab331/detection.json
+/content/imgs/imgs/xmlab331/source.jpg,xmlab331/source.jpg,Which organ appears in a pair in the picture?,lung,zh,/content/imgs/imgs/xmlab331/detection.json
+/content/imgs/imgs/xmlab331/source.jpg,xmlab331/source.jpg,What disease is on the left side of the lung in the picture?,atelectasis,zh,/content/imgs/imgs/xmlab331/detection.json
+/content/imgs/imgs/xmlab331/source.jpg,xmlab331/source.jpg,What diseases are included in the picture?,atelectasis,zh,/content/imgs/imgs/xmlab331/detection.json
+/content/imgs/imgs/xmlab331/source.jpg,xmlab331/source.jpg,"In this picture, can atelectasis be observed in the upper left lung?",no,zh,/content/imgs/imgs/xmlab331/detection.json
+/content/imgs/imgs/xmlab331/source.jpg,xmlab331/source.jpg,What color is the right lung shown in the picture?,black,zh,/content/imgs/imgs/xmlab331/detection.json
+/content/imgs/imgs/xmlab331/source.jpg,xmlab331/source.jpg,How many lungs are shown in the diagram?,2,zh,/content/imgs/imgs/xmlab331/detection.json
+/content/imgs/imgs/xmlab331/source.jpg,xmlab331/source.jpg,How harmful would it be to the body to take an image like this?,less,zh,/content/imgs/imgs/xmlab331/detection.json
+/content/imgs/imgs/xmlab331/source.jpg,xmlab331/source.jpg,Which organ in the picture belongs to the respiratory system?,lung,zh,/content/imgs/imgs/xmlab331/detection.json
+/content/imgs/imgs/xmlab346/source.jpg,xmlab346/source.jpg,Is this an X-ray?,yes,zh,/content/imgs/imgs/xmlab346/detection.json
+/content/imgs/imgs/xmlab346/source.jpg,xmlab346/source.jpg,Is this a cross section?,no,zh,/content/imgs/imgs/xmlab346/detection.json
+/content/imgs/imgs/xmlab346/source.jpg,xmlab346/source.jpg,In which part of the body are the organs in the picture located?,chest,zh,/content/imgs/imgs/xmlab346/detection.json
+/content/imgs/imgs/xmlab346/source.jpg,xmlab346/source.jpg,"Which side of the lung is abnormal in the picture, the left or the right?",left,zh,/content/imgs/imgs/xmlab346/detection.json
+/content/imgs/imgs/xmlab346/source.jpg,xmlab346/source.jpg,Where is the mass in the lung located in the picture?,left upper lung,zh,/content/imgs/imgs/xmlab346/detection.json
+/content/imgs/imgs/xmlab346/source.jpg,xmlab346/source.jpg,What are the major organ systems in the image?,chest,zh,/content/imgs/imgs/xmlab346/detection.json
+/content/imgs/imgs/xmlab346/source.jpg,xmlab346/source.jpg,What organ system is shown in the picture?,chest,zh,/content/imgs/imgs/xmlab346/detection.json
+/content/imgs/imgs/xmlab346/source.jpg,xmlab346/source.jpg,Are the lungs normal?,no,zh,/content/imgs/imgs/xmlab346/detection.json
+/content/imgs/imgs/xmlab346/source.jpg,xmlab346/source.jpg,Is this picture normal?,no,zh,/content/imgs/imgs/xmlab346/detection.json
+/content/imgs/imgs/xmlab346/source.jpg,xmlab346/source.jpg,"In this image, can a mass be observed in the right upper lung?",no,zh,/content/imgs/imgs/xmlab346/detection.json
+/content/imgs/imgs/xmlab346/source.jpg,xmlab346/source.jpg,What color are the lungs in the picture?,black,zh,/content/imgs/imgs/xmlab346/detection.json
+/content/imgs/imgs/xmlab346/source.jpg,xmlab346/source.jpg,How many organs are there in the picture?,2,zh,/content/imgs/imgs/xmlab346/detection.json
+/content/imgs/imgs/xmlab346/source.jpg,xmlab346/source.jpg,What is the function of the major organs in this photo?,breathe,zh,/content/imgs/imgs/xmlab346/detection.json
+/content/imgs/imgs/xmlab346/source.jpg,xmlab346/source.jpg,How to treat the disease located on the upper left side of the lung in the picture?,"drug treatment, surgical treatment",zh,/content/imgs/imgs/xmlab346/detection.json
+/content/imgs/imgs/xmlab346/source.jpg,xmlab346/source.jpg,Which organ in the picture belongs to the respiratory system?,lung,zh,/content/imgs/imgs/xmlab346/detection.json
+/content/imgs/imgs/xmlab355/source.jpg,xmlab355/source.jpg,What imaging modality was used for this image?,x-ray,zh,/content/imgs/imgs/xmlab355/detection.json
+/content/imgs/imgs/xmlab355/source.jpg,xmlab355/source.jpg,In which plane was this image scanned?,coronal plane,zh,/content/imgs/imgs/xmlab355/detection.json
+/content/imgs/imgs/xmlab355/source.jpg,xmlab355/source.jpg,Are the organs in the image present in the chest cavity?,yes,zh,/content/imgs/imgs/xmlab355/detection.json
+/content/imgs/imgs/xmlab355/source.jpg,xmlab355/source.jpg,Which lobe of the lung in the picture is abnormal?,right,zh,/content/imgs/imgs/xmlab355/detection.json
+/content/imgs/imgs/xmlab355/source.jpg,xmlab355/source.jpg,In which part of the lung is atelectasis located in the picture?,right lower lung,zh,/content/imgs/imgs/xmlab355/detection.json
+/content/imgs/imgs/xmlab355/source.jpg,xmlab355/source.jpg,Which organ appears in a pair in the picture?,lung,zh,/content/imgs/imgs/xmlab355/detection.json
+/content/imgs/imgs/xmlab355/source.jpg,xmlab355/source.jpg,What are the major organ systems in the image?,chest,zh,/content/imgs/imgs/xmlab355/detection.json
+/content/imgs/imgs/xmlab355/source.jpg,xmlab355/source.jpg,What is the disease on the right side of the lung?,atelectasis,zh,/content/imgs/imgs/xmlab355/detection.json
+/content/imgs/imgs/xmlab355/source.jpg,xmlab355/source.jpg,Is there any abnormality in the patient's right lung?,yes,zh,/content/imgs/imgs/xmlab355/detection.json
+/content/imgs/imgs/xmlab355/source.jpg,xmlab355/source.jpg,"In this image, can atelectasis be observed in the left lower lung?",no,zh,/content/imgs/imgs/xmlab355/detection.json
+/content/imgs/imgs/xmlab355/source.jpg,xmlab355/source.jpg,What color are the lungs in the picture?,black,zh,/content/imgs/imgs/xmlab355/detection.json
+/content/imgs/imgs/xmlab355/source.jpg,xmlab355/source.jpg,How many lungs are shown in the diagram?,2,zh,/content/imgs/imgs/xmlab355/detection.json
+/content/imgs/imgs/xmlab355/source.jpg,xmlab355/source.jpg,What is the function of the major organs in this photo?,breathe,zh,/content/imgs/imgs/xmlab355/detection.json
+/content/imgs/imgs/xmlab355/source.jpg,xmlab355/source.jpg,What symptoms does the disease in the lower right lung in the picture cause to the patient?,"chest tightness, shortness of breath, difficulty breathing, dry cough",zh,/content/imgs/imgs/xmlab355/detection.json
+/content/imgs/imgs/xmlab355/source.jpg,xmlab355/source.jpg,Which organ in the picture belongs to the respiratory system?,lung,zh,/content/imgs/imgs/xmlab355/detection.json
+/content/imgs/imgs/xmlab358/source.jpg,xmlab358/source.jpg,"What type of imaging does this image show, an MRI, CT, or X-ray?",x-ray,zh,/content/imgs/imgs/xmlab358/detection.json
+/content/imgs/imgs/xmlab358/source.jpg,xmlab358/source.jpg,"Which plane of the image is being scanned, the transverse plane or the coronal plane?",coronal plane,zh,/content/imgs/imgs/xmlab358/detection.json
+/content/imgs/imgs/xmlab358/source.jpg,xmlab358/source.jpg,"From the perspective of the entire body, where are the organs in this image located?",chest,zh,/content/imgs/imgs/xmlab358/detection.json
+/content/imgs/imgs/xmlab358/source.jpg,xmlab358/source.jpg,Which side of the lung in the picture is abnormal?,right,zh,/content/imgs/imgs/xmlab358/detection.json
+/content/imgs/imgs/xmlab358/source.jpg,xmlab358/source.jpg,In which part of the lungs is pneumonia located in the picture?,right lower lung,zh,/content/imgs/imgs/xmlab358/detection.json
+/content/imgs/imgs/xmlab358/source.jpg,xmlab358/source.jpg,What are the main organs in the image?,lung,zh,/content/imgs/imgs/xmlab358/detection.json
+/content/imgs/imgs/xmlab358/source.jpg,xmlab358/source.jpg,Is this image about the ribcage?,yes,zh,/content/imgs/imgs/xmlab358/detection.json
+/content/imgs/imgs/xmlab358/source.jpg,xmlab358/source.jpg,Does the patient have any abnormalities?,yes,zh,/content/imgs/imgs/xmlab358/detection.json
+/content/imgs/imgs/xmlab358/source.jpg,xmlab358/source.jpg,Is this picture normal?,no,zh,/content/imgs/imgs/xmlab358/detection.json
+/content/imgs/imgs/xmlab358/source.jpg,xmlab358/source.jpg,"In this picture, can pneumonia be observed in the right upper lung?",no,zh,/content/imgs/imgs/xmlab358/detection.json
+/content/imgs/imgs/xmlab358/source.jpg,xmlab358/source.jpg,What color are the lungs in the picture?,black,zh,/content/imgs/imgs/xmlab358/detection.json
+/content/imgs/imgs/xmlab358/source.jpg,xmlab358/source.jpg,How many organs are there in the picture?,2,zh,/content/imgs/imgs/xmlab358/detection.json
+/content/imgs/imgs/xmlab358/source.jpg,xmlab358/source.jpg,What is the function of the major organs in this photo?,breathe,zh,/content/imgs/imgs/xmlab358/detection.json
+/content/imgs/imgs/xmlab358/source.jpg,xmlab358/source.jpg,How to treat the condition located on the lower right side of the lung in the picture?,"medication, supportive care",zh,/content/imgs/imgs/xmlab358/detection.json
+/content/imgs/imgs/xmlab358/source.jpg,xmlab358/source.jpg,Which organ in the picture belongs to the circulatory system?,heart,zh,/content/imgs/imgs/xmlab358/detection.json
+/content/imgs/imgs/xmlab376/source.jpg,xmlab376/source.jpg,Is this a CT image?,no,zh,/content/imgs/imgs/xmlab376/detection.json
+/content/imgs/imgs/xmlab376/source.jpg,xmlab376/source.jpg,Which scanning plane does this image belong to?,coronal plane,zh,/content/imgs/imgs/xmlab376/detection.json
+/content/imgs/imgs/xmlab376/source.jpg,xmlab376/source.jpg,"From the perspective of the entire body, where are the organs in this image located?",chest,zh,/content/imgs/imgs/xmlab376/detection.json
+/content/imgs/imgs/xmlab376/source.jpg,xmlab376/source.jpg,"Which side of the lung is abnormal in the picture, the left or the right?",left,zh,/content/imgs/imgs/xmlab376/detection.json
+/content/imgs/imgs/xmlab376/source.jpg,xmlab376/source.jpg,In which part of the lungs is pneumonia located in the picture?,left lower lung,zh,/content/imgs/imgs/xmlab376/detection.json
+/content/imgs/imgs/xmlab376/source.jpg,xmlab376/source.jpg,Is this image about the head?,no,zh,/content/imgs/imgs/xmlab376/detection.json
+/content/imgs/imgs/xmlab376/source.jpg,xmlab376/source.jpg,Is this image about the ribcage?,yes,zh,/content/imgs/imgs/xmlab376/detection.json
+/content/imgs/imgs/xmlab376/source.jpg,xmlab376/source.jpg,Is this picture normal?,no,zh,/content/imgs/imgs/xmlab376/detection.json
+/content/imgs/imgs/xmlab376/source.jpg,xmlab376/source.jpg,Is there any abnormality in the patient's left lung?,yes,zh,/content/imgs/imgs/xmlab376/detection.json
+/content/imgs/imgs/xmlab376/source.jpg,xmlab376/source.jpg,"In this picture, can pneumonia be observed in the right lower lung?",no,zh,/content/imgs/imgs/xmlab376/detection.json
+/content/imgs/imgs/xmlab376/source.jpg,xmlab376/source.jpg,What color are the lungs in the picture?,black,zh,/content/imgs/imgs/xmlab376/detection.json
+/content/imgs/imgs/xmlab376/source.jpg,xmlab376/source.jpg,How many lungs are shown in the diagram?,2,zh,/content/imgs/imgs/xmlab376/detection.json
+/content/imgs/imgs/xmlab376/source.jpg,xmlab376/source.jpg,What can the black organs in this picture be used for?,breathe,zh,/content/imgs/imgs/xmlab376/detection.json
+/content/imgs/imgs/xmlab376/source.jpg,xmlab376/source.jpg,How to prevent the occurrence of lesions in the left lower lobe of the lungs?,pay attention to keeping warm from cold and strengthening physical fitness,zh,/content/imgs/imgs/xmlab376/detection.json
+/content/imgs/imgs/xmlab376/source.jpg,xmlab376/source.jpg,Which organ in the picture belongs to the circulatory system?,heart,zh,/content/imgs/imgs/xmlab376/detection.json
+/content/imgs/imgs/xmlab379/source.jpg,xmlab379/source.jpg,Is this a CT image?,no,zh,/content/imgs/imgs/xmlab379/detection.json
+/content/imgs/imgs/xmlab379/source.jpg,xmlab379/source.jpg,"Which plane of the image is being scanned, the transverse plane or the coronal plane?",coronal plane,zh,/content/imgs/imgs/xmlab379/detection.json
+/content/imgs/imgs/xmlab379/source.jpg,xmlab379/source.jpg,"From the perspective of the entire body, where are the organs in this image located?",chest,zh,/content/imgs/imgs/xmlab379/detection.json
+/content/imgs/imgs/xmlab379/source.jpg,xmlab379/source.jpg,Which side of the lung in the picture is abnormal?,left,zh,/content/imgs/imgs/xmlab379/detection.json
+/content/imgs/imgs/xmlab379/source.jpg,xmlab379/source.jpg,In which part of the lung is atelectasis located in the picture?,left lower lung,zh,/content/imgs/imgs/xmlab379/detection.json
+/content/imgs/imgs/xmlab379/source.jpg,xmlab379/source.jpg,Is this image about the ribcage?,yes,zh,/content/imgs/imgs/xmlab379/detection.json
+/content/imgs/imgs/xmlab379/source.jpg,xmlab379/source.jpg,What are the main organs in the image?,lung,zh,/content/imgs/imgs/xmlab379/detection.json
+/content/imgs/imgs/xmlab379/source.jpg,xmlab379/source.jpg,Do your lungs look abnormal?,yes,zh,/content/imgs/imgs/xmlab379/detection.json
+/content/imgs/imgs/xmlab379/source.jpg,xmlab379/source.jpg,Are the lungs normal?,no,zh,/content/imgs/imgs/xmlab379/detection.json
+/content/imgs/imgs/xmlab379/source.jpg,xmlab379/source.jpg,"In this image, can atelectasis be observed in the left lower lung?",can,zh,/content/imgs/imgs/xmlab379/detection.json
+/content/imgs/imgs/xmlab379/source.jpg,xmlab379/source.jpg,What color is the left lung shown in the picture?,grey,zh,/content/imgs/imgs/xmlab379/detection.json
+/content/imgs/imgs/xmlab379/source.jpg,xmlab379/source.jpg,How many lungs are shown in the diagram?,2,zh,/content/imgs/imgs/xmlab379/detection.json
+/content/imgs/imgs/xmlab379/source.jpg,xmlab379/source.jpg,What could the organ in the center of this picture be used for?,promote blood flow,zh,/content/imgs/imgs/xmlab379/detection.json
+/content/imgs/imgs/xmlab379/source.jpg,xmlab379/source.jpg,How to treat the condition located on the lower left side of the lung in the picture?,"physical therapy, surgical treatment",zh,/content/imgs/imgs/xmlab379/detection.json
+/content/imgs/imgs/xmlab379/source.jpg,xmlab379/source.jpg,Which organ in the picture belongs to the circulatory system?,heart,zh,/content/imgs/imgs/xmlab379/detection.json
+/content/imgs/imgs/xmlab381/source.jpg,xmlab381/source.jpg,Was this picture taken via X-ray?,yes,zh,/content/imgs/imgs/xmlab381/detection.json
+/content/imgs/imgs/xmlab381/source.jpg,xmlab381/source.jpg,Is this the coronal plane?,yes,zh,/content/imgs/imgs/xmlab381/detection.json
+/content/imgs/imgs/xmlab381/source.jpg,xmlab381/source.jpg,Which part of the body does this image belong to?,chest,zh,/content/imgs/imgs/xmlab381/detection.json
+/content/imgs/imgs/xmlab381/source.jpg,xmlab381/source.jpg,Which lobe of the lung in the picture is normal?,right,zh,/content/imgs/imgs/xmlab381/detection.json
+/content/imgs/imgs/xmlab381/source.jpg,xmlab381/source.jpg,In which part of the lung is atelectasis located in the picture?,left lower lung,zh,/content/imgs/imgs/xmlab381/detection.json
+/content/imgs/imgs/xmlab381/source.jpg,xmlab381/source.jpg,What organ system is shown in the picture?,chest,zh,/content/imgs/imgs/xmlab381/detection.json
+/content/imgs/imgs/xmlab381/source.jpg,xmlab381/source.jpg,Which organ appears in a pair in the picture?,lung,zh,/content/imgs/imgs/xmlab381/detection.json
+/content/imgs/imgs/xmlab381/source.jpg,xmlab381/source.jpg,Is there any abnormality in the patient's right lung?,no,zh,/content/imgs/imgs/xmlab381/detection.json
+/content/imgs/imgs/xmlab381/source.jpg,xmlab381/source.jpg,Does the patient have any abnormalities?,yes,zh,/content/imgs/imgs/xmlab381/detection.json
+/content/imgs/imgs/xmlab381/source.jpg,xmlab381/source.jpg,"In this image, can atelectasis be observed in the left lower lung?",can,zh,/content/imgs/imgs/xmlab381/detection.json
+/content/imgs/imgs/xmlab381/source.jpg,xmlab381/source.jpg,What color are the lungs in the picture?,black,zh,/content/imgs/imgs/xmlab381/detection.json
+/content/imgs/imgs/xmlab381/source.jpg,xmlab381/source.jpg,How many lungs are shown in the diagram?,2,zh,/content/imgs/imgs/xmlab381/detection.json
+/content/imgs/imgs/xmlab381/source.jpg,xmlab381/source.jpg,What could the organ in the center of this picture be used for?,promote blood flow,zh,/content/imgs/imgs/xmlab381/detection.json
+/content/imgs/imgs/xmlab381/source.jpg,xmlab381/source.jpg,What symptoms does the disease in the lower left lung in the picture cause to the patient?,"chest tightness, shortness of breath, difficulty breathing, dry cough",zh,/content/imgs/imgs/xmlab381/detection.json
+/content/imgs/imgs/xmlab381/source.jpg,xmlab381/source.jpg,Which organ in the picture belongs to the respiratory system?,lung,zh,/content/imgs/imgs/xmlab381/detection.json
+/content/imgs/imgs/xmlab391/source.jpg,xmlab391/source.jpg,Was this picture taken by CT?,no,zh,/content/imgs/imgs/xmlab391/detection.json
+/content/imgs/imgs/xmlab391/source.jpg,xmlab391/source.jpg,Is this a cross section?,no,zh,/content/imgs/imgs/xmlab391/detection.json
+/content/imgs/imgs/xmlab391/source.jpg,xmlab391/source.jpg,Which part of the body does this image belong to?,chest,zh,/content/imgs/imgs/xmlab391/detection.json
+/content/imgs/imgs/xmlab391/source.jpg,xmlab391/source.jpg,Where is the abnormal location in the picture?,heart,zh,/content/imgs/imgs/xmlab391/detection.json
+/content/imgs/imgs/xmlab391/source.jpg,xmlab391/source.jpg,Where is cardiac hypertrophy located in the chest?,heart,zh,/content/imgs/imgs/xmlab391/detection.json
+/content/imgs/imgs/xmlab391/source.jpg,xmlab391/source.jpg,What are the main organs in the image?,lung,zh,/content/imgs/imgs/xmlab391/detection.json
+/content/imgs/imgs/xmlab391/source.jpg,xmlab391/source.jpg,What are the major organ systems in the image?,chest,zh,/content/imgs/imgs/xmlab391/detection.json
+/content/imgs/imgs/xmlab391/source.jpg,xmlab391/source.jpg,Does the patient have any abnormalities?,yes,zh,/content/imgs/imgs/xmlab391/detection.json
+/content/imgs/imgs/xmlab391/source.jpg,xmlab391/source.jpg,What diseases are included in the picture?,cardiomegaly,zh,/content/imgs/imgs/xmlab391/detection.json
+/content/imgs/imgs/xmlab391/source.jpg,xmlab391/source.jpg,"In this image, can cardiac hypertrophy be observed?",can,zh,/content/imgs/imgs/xmlab391/detection.json
+/content/imgs/imgs/xmlab391/source.jpg,xmlab391/source.jpg,What color is the right lung shown in the picture?,black,zh,/content/imgs/imgs/xmlab391/detection.json
+/content/imgs/imgs/xmlab391/source.jpg,xmlab391/source.jpg,How many lungs are there in the picture?,2,zh,/content/imgs/imgs/xmlab391/detection.json
+/content/imgs/imgs/xmlab391/source.jpg,xmlab391/source.jpg,What is the function of the major organs in this photo?,breathe,zh,/content/imgs/imgs/xmlab391/detection.json
+/content/imgs/imgs/xmlab391/source.jpg,xmlab391/source.jpg,How to prevent the heart disease in the picture?,live healthy and stay healthy,zh,/content/imgs/imgs/xmlab391/detection.json
+/content/imgs/imgs/xmlab391/source.jpg,xmlab391/source.jpg,Which organ in the picture belongs to the circulatory system?,heart,zh,/content/imgs/imgs/xmlab391/detection.json
+/content/imgs/imgs/xmlab121/source.jpg,xmlab121/source.jpg,What modality is used to take this image?,x-ray,en,/content/imgs/imgs/xmlab121/detection.json
+/content/imgs/imgs/xmlab121/source.jpg,xmlab121/source.jpg,Which part of the body does this image belong to?,chest,en,/content/imgs/imgs/xmlab121/detection.json
+/content/imgs/imgs/xmlab121/source.jpg,xmlab121/source.jpg,Are there abnormalities in this image?,yes,en,/content/imgs/imgs/xmlab121/detection.json
+/content/imgs/imgs/xmlab121/source.jpg,xmlab121/source.jpg,What is the largest organ in the picture?,lung,en,/content/imgs/imgs/xmlab121/detection.json
+/content/imgs/imgs/xmlab121/source.jpg,xmlab121/source.jpg,What diseases are included in the picture?,atelectasis,en,/content/imgs/imgs/xmlab121/detection.json
+/content/imgs/imgs/xmlab121/source.jpg,xmlab121/source.jpg,Where is/are the abnormality located?,"left lung, lower right",en,/content/imgs/imgs/xmlab121/detection.json
+/content/imgs/imgs/xmlab121/source.jpg,xmlab121/source.jpg,Is the lung healthy?,no,en,/content/imgs/imgs/xmlab121/detection.json
+/content/imgs/imgs/xmlab330/source.jpg,xmlab330/source.jpg,Is this image taken via X-Ray?,yes,en,/content/imgs/imgs/xmlab330/detection.json
+/content/imgs/imgs/xmlab330/source.jpg,xmlab330/source.jpg,Is this a coronal plane?,yes,en,/content/imgs/imgs/xmlab330/detection.json
+/content/imgs/imgs/xmlab330/source.jpg,xmlab330/source.jpg,Where does the image represent in the body?,chest,en,/content/imgs/imgs/xmlab330/detection.json
+/content/imgs/imgs/xmlab330/source.jpg,xmlab330/source.jpg,Where is the abnormality in this image?,right lung,en,/content/imgs/imgs/xmlab330/detection.json
+/content/imgs/imgs/xmlab330/source.jpg,xmlab330/source.jpg,What part of the lung is the mass located in?,right lung,en,/content/imgs/imgs/xmlab330/detection.json
+/content/imgs/imgs/xmlab330/source.jpg,xmlab330/source.jpg,What organ system is primarily present in this image?,chest,en,/content/imgs/imgs/xmlab330/detection.json
+/content/imgs/imgs/xmlab330/source.jpg,xmlab330/source.jpg,What is the organ system visualized?,chest,en,/content/imgs/imgs/xmlab330/detection.json
+/content/imgs/imgs/xmlab330/source.jpg,xmlab330/source.jpg,Is the lung healthy?,no,en,/content/imgs/imgs/xmlab330/detection.json
+/content/imgs/imgs/xmlab330/source.jpg,xmlab330/source.jpg,What disease is/are shown on the right of lung?,pulmonary mass,en,/content/imgs/imgs/xmlab330/detection.json
+/content/imgs/imgs/xmlab330/source.jpg,xmlab330/source.jpg,Can mass be observed on the lower right lung in this picture?,yes,en,/content/imgs/imgs/xmlab330/detection.json
+/content/imgs/imgs/xmlab330/source.jpg,xmlab330/source.jpg,What color does the right lung show in the picture?,black,en,/content/imgs/imgs/xmlab330/detection.json
+/content/imgs/imgs/xmlab330/source.jpg,xmlab330/source.jpg,How many existing heart in this image?,1,en,/content/imgs/imgs/xmlab330/detection.json
+/content/imgs/imgs/xmlab330/source.jpg,xmlab330/source.jpg,What can the organ with black color in this image be used for?,breathe,en,/content/imgs/imgs/xmlab330/detection.json
+/content/imgs/imgs/xmlab330/source.jpg,xmlab330/source.jpg,How to treat the disease located on the right of lung in this image?,"medical treatment, surgical treatment",en,/content/imgs/imgs/xmlab330/detection.json
+/content/imgs/imgs/xmlab330/source.jpg,xmlab330/source.jpg,Which organs/organ in the picture belong to the circulatory system?,heart,en,/content/imgs/imgs/xmlab330/detection.json
+/content/imgs/imgs/xmlab366/source.jpg,xmlab366/source.jpg,What modality is shown in this image?,x-ray,en,/content/imgs/imgs/xmlab366/detection.json
+/content/imgs/imgs/xmlab366/source.jpg,xmlab366/source.jpg,Is this a transverse section?,no,en,/content/imgs/imgs/xmlab366/detection.json
+/content/imgs/imgs/xmlab366/source.jpg,xmlab366/source.jpg,Do the organs in the image exist in the abdomen?,no,en,/content/imgs/imgs/xmlab366/detection.json
+/content/imgs/imgs/xmlab366/source.jpg,xmlab366/source.jpg,Which side of lung is abnormal in this image?,left,en,/content/imgs/imgs/xmlab366/detection.json
+/content/imgs/imgs/xmlab366/source.jpg,xmlab366/source.jpg,What part of the lung is the pneumonia located in?,lower left lung,en,/content/imgs/imgs/xmlab366/detection.json
+/content/imgs/imgs/xmlab366/source.jpg,xmlab366/source.jpg,What organ system is primarily present in this image?,chest,en,/content/imgs/imgs/xmlab366/detection.json
+/content/imgs/imgs/xmlab366/source.jpg,xmlab366/source.jpg,Which organ system is imaged?,chest,en,/content/imgs/imgs/xmlab366/detection.json
+/content/imgs/imgs/xmlab366/source.jpg,xmlab366/source.jpg,What diseases are included in the picture?,pneumonia,en,/content/imgs/imgs/xmlab366/detection.json
+/content/imgs/imgs/xmlab366/source.jpg,xmlab366/source.jpg,Is the lung abnormal?,yes,en,/content/imgs/imgs/xmlab366/detection.json
+/content/imgs/imgs/xmlab366/source.jpg,xmlab366/source.jpg,Can pneumonia be observed on the upper right lung in this picture?,no,en,/content/imgs/imgs/xmlab366/detection.json
+/content/imgs/imgs/xmlab366/source.jpg,xmlab366/source.jpg,What color does the right lung show in the picture?,black,en,/content/imgs/imgs/xmlab366/detection.json
+/content/imgs/imgs/xmlab366/source.jpg,xmlab366/source.jpg,How many lungs are shown in this image?,2,en,/content/imgs/imgs/xmlab366/detection.json
+/content/imgs/imgs/xmlab366/source.jpg,xmlab366/source.jpg,What is the function of the main organ in this picture?,breathe,en,/content/imgs/imgs/xmlab366/detection.json
+/content/imgs/imgs/xmlab366/source.jpg,xmlab366/source.jpg,How to prevent the occurrence of the disease on the lower left lobe of lung in this image?,"pay attention to prevent cold and keep warm, enhance physical fitness",en,/content/imgs/imgs/xmlab366/detection.json
+/content/imgs/imgs/xmlab366/source.jpg,xmlab366/source.jpg,Which organs/organ is part of the respiratory system in this image?,lung,en,/content/imgs/imgs/xmlab366/detection.json
+/content/imgs/imgs/xmlab379/source.jpg,xmlab379/source.jpg,What type of medical image is this?,x-ray,en,/content/imgs/imgs/xmlab379/detection.json
+/content/imgs/imgs/xmlab379/source.jpg,xmlab379/source.jpg,What scanning plane does this image belong to?,coronal plane,en,/content/imgs/imgs/xmlab379/detection.json
+/content/imgs/imgs/xmlab379/source.jpg,xmlab379/source.jpg,Which part of the human body is the organ located in the image?,chest,en,/content/imgs/imgs/xmlab379/detection.json
+/content/imgs/imgs/xmlab379/source.jpg,xmlab379/source.jpg,Where is the heart in this image?,center,en,/content/imgs/imgs/xmlab379/detection.json
+/content/imgs/imgs/xmlab379/source.jpg,xmlab379/source.jpg,Where is/are the atelectasis located?,lower left lung,en,/content/imgs/imgs/xmlab379/detection.json
+/content/imgs/imgs/xmlab379/source.jpg,xmlab379/source.jpg,What organ system is primarily present in this image?,chest,en,/content/imgs/imgs/xmlab379/detection.json
+/content/imgs/imgs/xmlab379/source.jpg,xmlab379/source.jpg,Is this a study of the chest?,yes,en,/content/imgs/imgs/xmlab379/detection.json
+/content/imgs/imgs/xmlab379/source.jpg,xmlab379/source.jpg,Is the lung normal appearing?,no,en,/content/imgs/imgs/xmlab379/detection.json
+/content/imgs/imgs/xmlab379/source.jpg,xmlab379/source.jpg,What diseases are included in the picture?,atelectasis,en,/content/imgs/imgs/xmlab379/detection.json
+/content/imgs/imgs/xmlab379/source.jpg,xmlab379/source.jpg,Can atelectasis be observed on the lower right lung in this picture?,no,en,/content/imgs/imgs/xmlab379/detection.json
+/content/imgs/imgs/xmlab379/source.jpg,xmlab379/source.jpg,What color does the right lung show in the picture?,gray,en,/content/imgs/imgs/xmlab379/detection.json
+/content/imgs/imgs/xmlab379/source.jpg,xmlab379/source.jpg,How many existing lungs in this image?,2,en,/content/imgs/imgs/xmlab379/detection.json
+/content/imgs/imgs/xmlab379/source.jpg,xmlab379/source.jpg,What is the effect of the main organ in this picture?,breathe,en,/content/imgs/imgs/xmlab379/detection.json
+/content/imgs/imgs/xmlab379/source.jpg,xmlab379/source.jpg,What kind of symptoms will the disease on the lower left of lung bring to the patient?,"chest tightness, shortness of breath, difficulty breathing, dry cough",en,/content/imgs/imgs/xmlab379/detection.json
+/content/imgs/imgs/xmlab379/source.jpg,xmlab379/source.jpg,Which organs/organ is part of the circulatory system in this image?,heart,en,/content/imgs/imgs/xmlab379/detection.json
+/content/imgs/imgs/xmlab391/source.jpg,xmlab391/source.jpg,What type of medical image is this?,x-ray,en,/content/imgs/imgs/xmlab391/detection.json
+/content/imgs/imgs/xmlab391/source.jpg,xmlab391/source.jpg,"Which plane is the image scanned, transverse plane or coronal plane?",coronal plane,en,/content/imgs/imgs/xmlab391/detection.json
+/content/imgs/imgs/xmlab391/source.jpg,xmlab391/source.jpg,Which part do the organs in this image locate from the aspect of the whole body?,chest,en,/content/imgs/imgs/xmlab391/detection.json
+/content/imgs/imgs/xmlab391/source.jpg,xmlab391/source.jpg,Which part of chest is abnormal in this image?,heart,en,/content/imgs/imgs/xmlab391/detection.json
+/content/imgs/imgs/xmlab391/source.jpg,xmlab391/source.jpg,Where is/are the cardiomegaly located in this image?,heart,en,/content/imgs/imgs/xmlab391/detection.json
+/content/imgs/imgs/xmlab391/source.jpg,xmlab391/source.jpg,Is this a study of the chest?,yes,en,/content/imgs/imgs/xmlab391/detection.json
+/content/imgs/imgs/xmlab391/source.jpg,xmlab391/source.jpg,Which organ system is imaged?,chest,en,/content/imgs/imgs/xmlab391/detection.json
+/content/imgs/imgs/xmlab391/source.jpg,xmlab391/source.jpg,Does the lung look abnormal?,no,en,/content/imgs/imgs/xmlab391/detection.json
+/content/imgs/imgs/xmlab391/source.jpg,xmlab391/source.jpg,Is the lung abnormal?,no,en,/content/imgs/imgs/xmlab391/detection.json
+/content/imgs/imgs/xmlab391/source.jpg,xmlab391/source.jpg,Can cardiomegaly be observed in this picture?,yes,en,/content/imgs/imgs/xmlab391/detection.json
+/content/imgs/imgs/xmlab391/source.jpg,xmlab391/source.jpg,What color does the left lung show in the picture?,black,en,/content/imgs/imgs/xmlab391/detection.json
+/content/imgs/imgs/xmlab391/source.jpg,xmlab391/source.jpg,How many organs are there in this image?,2,en,/content/imgs/imgs/xmlab391/detection.json
+/content/imgs/imgs/xmlab391/source.jpg,xmlab391/source.jpg,What is the effect of the center organ in this picture?,promote blood flow,en,/content/imgs/imgs/xmlab391/detection.json
+/content/imgs/imgs/xmlab391/source.jpg,xmlab391/source.jpg,Which organs/organ in the picture belong to the circulatory system?,heart,en,/content/imgs/imgs/xmlab391/detection.json
+/content/imgs/imgs/xmlab149/source.jpg,xmlab149/source.jpg,How is this picture imaged?,x-ray,zh,/content/imgs/imgs/xmlab149/detection.json
+/content/imgs/imgs/xmlab149/source.jpg,xmlab149/source.jpg,Which part of the body does the area included in the image belong to?,chest,zh,/content/imgs/imgs/xmlab149/detection.json
+/content/imgs/imgs/xmlab149/source.jpg,xmlab149/source.jpg,Are there any anomalies in the picture?,yes,zh,/content/imgs/imgs/xmlab149/detection.json
+/content/imgs/imgs/xmlab149/source.jpg,xmlab149/source.jpg,What is the largest organ in the picture?,lung,zh,/content/imgs/imgs/xmlab149/detection.json
+/content/imgs/imgs/xmlab149/source.jpg,xmlab149/source.jpg,What diseases are included in the picture?,pneumonia,zh,/content/imgs/imgs/xmlab149/detection.json
+/content/imgs/imgs/xmlab149/source.jpg,xmlab149/source.jpg,Where are the abnormal lesions located?,"left lung, right side",zh,/content/imgs/imgs/xmlab149/detection.json
+/content/imgs/imgs/xmlab149/source.jpg,xmlab149/source.jpg,Are the lungs abnormal?,yes,zh,/content/imgs/imgs/xmlab149/detection.json
+/content/imgs/imgs/xmlab149/source.jpg,xmlab149/source.jpg,Which organ in the picture is abnormal?,lung,zh,/content/imgs/imgs/xmlab149/detection.json
+/content/imgs/imgs/xmlab159/source.jpg,xmlab159/source.jpg,How is this picture imaged?,x-ray,zh,/content/imgs/imgs/xmlab159/detection.json
+/content/imgs/imgs/xmlab159/source.jpg,xmlab159/source.jpg,Which part of the body does the area included in the image belong to?,chest,zh,/content/imgs/imgs/xmlab159/detection.json
+/content/imgs/imgs/xmlab159/source.jpg,xmlab159/source.jpg,Does this picture look normal?,no,zh,/content/imgs/imgs/xmlab159/detection.json
+/content/imgs/imgs/xmlab159/source.jpg,xmlab159/source.jpg,What is the largest organ in the picture?,lung,zh,/content/imgs/imgs/xmlab159/detection.json
+/content/imgs/imgs/xmlab159/source.jpg,xmlab159/source.jpg,What diseases are included in the picture?,pulmonary nodules,zh,/content/imgs/imgs/xmlab159/detection.json
+/content/imgs/imgs/xmlab159/source.jpg,xmlab159/source.jpg,Where are the abnormal lesions located?,"left lung, right side",zh,/content/imgs/imgs/xmlab159/detection.json
+/content/imgs/imgs/xmlab159/source.jpg,xmlab159/source.jpg,Are the lungs abnormal?,yes,zh,/content/imgs/imgs/xmlab159/detection.json
+/content/imgs/imgs/xmlab159/source.jpg,xmlab159/source.jpg,"Which is abnormal, the lungs or the heart?",lung,zh,/content/imgs/imgs/xmlab159/detection.json
+/content/imgs/imgs/xmlab382/source.jpg,xmlab382/source.jpg,What imaging modality was used to take this photo?,x-ray,zh,/content/imgs/imgs/xmlab382/detection.json
+/content/imgs/imgs/xmlab382/source.jpg,xmlab382/source.jpg,What is the scan plane of this image?,coronal plane,zh,/content/imgs/imgs/xmlab382/detection.json
+/content/imgs/imgs/xmlab382/source.jpg,xmlab382/source.jpg,Do the organs in the image exist in the pelvic cavity?,no,zh,/content/imgs/imgs/xmlab382/detection.json
+/content/imgs/imgs/xmlab382/source.jpg,xmlab382/source.jpg,Which lobe of the lung in the picture is normal?,right,zh,/content/imgs/imgs/xmlab382/detection.json
+/content/imgs/imgs/xmlab382/source.jpg,xmlab382/source.jpg,In which part of the lungs is pneumonia located in the picture?,left lower lung,zh,/content/imgs/imgs/xmlab382/detection.json
+/content/imgs/imgs/xmlab382/source.jpg,xmlab382/source.jpg,Which organ appears in a pair in the picture?,lung,zh,/content/imgs/imgs/xmlab382/detection.json
+/content/imgs/imgs/xmlab382/source.jpg,xmlab382/source.jpg,What are the main organs in the image?,lung,zh,/content/imgs/imgs/xmlab382/detection.json
+/content/imgs/imgs/xmlab382/source.jpg,xmlab382/source.jpg,Is there anything unusual about this image?,yes,zh,/content/imgs/imgs/xmlab382/detection.json
+/content/imgs/imgs/xmlab382/source.jpg,xmlab382/source.jpg,Is this picture normal?,no,zh,/content/imgs/imgs/xmlab382/detection.json
+/content/imgs/imgs/xmlab382/source.jpg,xmlab382/source.jpg,"In this picture, can pneumonia be observed in the right lower lung?",no,zh,/content/imgs/imgs/xmlab382/detection.json
+/content/imgs/imgs/xmlab382/source.jpg,xmlab382/source.jpg,What color is the right lung shown in the picture?,black,zh,/content/imgs/imgs/xmlab382/detection.json
+/content/imgs/imgs/xmlab382/source.jpg,xmlab382/source.jpg,How many organs are there in the picture?,2,zh,/content/imgs/imgs/xmlab382/detection.json
+/content/imgs/imgs/xmlab382/source.jpg,xmlab382/source.jpg,What could the organ in the center of this picture be used for?,promote blood flow,zh,/content/imgs/imgs/xmlab382/detection.json
+/content/imgs/imgs/xmlab382/source.jpg,xmlab382/source.jpg,How to prevent the occurrence of lesions in the left lower lobe of the lungs?,pay attention to keeping warm from cold and strengthening physical fitness,zh,/content/imgs/imgs/xmlab382/detection.json
+/content/imgs/imgs/xmlab382/source.jpg,xmlab382/source.jpg,Which organ in the picture belongs to the respiratory system?,lung,zh,/content/imgs/imgs/xmlab382/detection.json
+/content/imgs/imgs/xmlab390/source.jpg,xmlab390/source.jpg,How is this picture imaged?,x-ray,zh,/content/imgs/imgs/xmlab390/detection.json
+/content/imgs/imgs/xmlab390/source.jpg,xmlab390/source.jpg,What is the scan plane of this image?,coronal plane,zh,/content/imgs/imgs/xmlab390/detection.json
+/content/imgs/imgs/xmlab390/source.jpg,xmlab390/source.jpg,"From the perspective of the entire body, where are the organs in this image located?",chest,zh,/content/imgs/imgs/xmlab390/detection.json
+/content/imgs/imgs/xmlab390/source.jpg,xmlab390/source.jpg,"Which side of the lung is abnormal in the picture, the left or the right?",right,zh,/content/imgs/imgs/xmlab390/detection.json
+/content/imgs/imgs/xmlab390/source.jpg,xmlab390/source.jpg,In which part of the lung is the fluid located in the picture?,right lower lung,zh,/content/imgs/imgs/xmlab390/detection.json
+/content/imgs/imgs/xmlab390/source.jpg,xmlab390/source.jpg,What are the major organ systems in the image?,chest,zh,/content/imgs/imgs/xmlab390/detection.json
+/content/imgs/imgs/xmlab390/source.jpg,xmlab390/source.jpg,Is this image about the ribcage?,yes,zh,/content/imgs/imgs/xmlab390/detection.json
+/content/imgs/imgs/xmlab390/source.jpg,xmlab390/source.jpg,Is there any abnormality in the patient's right lung?,yes,zh,/content/imgs/imgs/xmlab390/detection.json
+/content/imgs/imgs/xmlab390/source.jpg,xmlab390/source.jpg,Does the patient have any abnormalities?,yes,zh,/content/imgs/imgs/xmlab390/detection.json
+/content/imgs/imgs/xmlab390/source.jpg,xmlab390/source.jpg,"In this picture, can fluid accumulation be observed in the right lower lung?",can,zh,/content/imgs/imgs/xmlab390/detection.json
+/content/imgs/imgs/xmlab390/source.jpg,xmlab390/source.jpg,What color is the right lung shown in the picture?,black,zh,/content/imgs/imgs/xmlab390/detection.json
+/content/imgs/imgs/xmlab390/source.jpg,xmlab390/source.jpg,How many lungs are shown in the diagram?,2,zh,/content/imgs/imgs/xmlab390/detection.json
+/content/imgs/imgs/xmlab390/source.jpg,xmlab390/source.jpg,What can the black organs in this picture be used for?,breathe,zh,/content/imgs/imgs/xmlab390/detection.json
+/content/imgs/imgs/xmlab390/source.jpg,xmlab390/source.jpg,How to treat the condition located on the lower right side of the lung in the picture?,"drug treatment, surgical treatment",zh,/content/imgs/imgs/xmlab390/detection.json
+/content/imgs/imgs/xmlab390/source.jpg,xmlab390/source.jpg,Which organ in the picture belongs to the respiratory system?,lung,zh,/content/imgs/imgs/xmlab390/detection.json
+/content/imgs/imgs/xmlab124/source.jpg,xmlab124/source.jpg,What modality is used to take this image?,x-ray,en,/content/imgs/imgs/xmlab124/detection.json
+/content/imgs/imgs/xmlab124/source.jpg,xmlab124/source.jpg,Which part of the body does this image belong to?,chest,en,/content/imgs/imgs/xmlab124/detection.json
+/content/imgs/imgs/xmlab124/source.jpg,xmlab124/source.jpg,What is the largest organ in the picture?,lung,en,/content/imgs/imgs/xmlab124/detection.json
+/content/imgs/imgs/xmlab124/source.jpg,xmlab124/source.jpg,What diseases are included in the picture?,cardiomegaly,en,/content/imgs/imgs/xmlab124/detection.json
+/content/imgs/imgs/xmlab124/source.jpg,xmlab124/source.jpg,Where is/are the abnormality located?,center,en,/content/imgs/imgs/xmlab124/detection.json
+/content/imgs/imgs/xmlab124/source.jpg,xmlab124/source.jpg,Are there abnormalities in this image?,yes,en,/content/imgs/imgs/xmlab124/detection.json
+/content/imgs/imgs/xmlab124/source.jpg,xmlab124/source.jpg,"Which organ is abnormal, heart or lung?",heart,en,/content/imgs/imgs/xmlab124/detection.json
+/content/imgs/imgs/xmlab159/source.jpg,xmlab159/source.jpg,What modality is used to take this image?,x-ray,en,/content/imgs/imgs/xmlab159/detection.json
+/content/imgs/imgs/xmlab159/source.jpg,xmlab159/source.jpg,Which part of the body does this image belong to?,chest,en,/content/imgs/imgs/xmlab159/detection.json
+/content/imgs/imgs/xmlab159/source.jpg,xmlab159/source.jpg,Does this image look normal?,no,en,/content/imgs/imgs/xmlab159/detection.json
+/content/imgs/imgs/xmlab159/source.jpg,xmlab159/source.jpg,What is the largest organ in the picture?,lung,en,/content/imgs/imgs/xmlab159/detection.json
+/content/imgs/imgs/xmlab159/source.jpg,xmlab159/source.jpg,What diseases are included in the picture?,nodule,en,/content/imgs/imgs/xmlab159/detection.json
+/content/imgs/imgs/xmlab159/source.jpg,xmlab159/source.jpg,Where is/are the abnormality located?,"left lung, right",en,/content/imgs/imgs/xmlab159/detection.json
+/content/imgs/imgs/xmlab159/source.jpg,xmlab159/source.jpg,Is the lung healthy?,no,en,/content/imgs/imgs/xmlab159/detection.json
+/content/imgs/imgs/xmlab159/source.jpg,xmlab159/source.jpg,"Which organ is abnormal, heart or lung?",lung,en,/content/imgs/imgs/xmlab159/detection.json
+/content/imgs/imgs/xmlab169/source.jpg,xmlab169/source.jpg,What modality is used to take this image?,x-ray,en,/content/imgs/imgs/xmlab169/detection.json
+/content/imgs/imgs/xmlab169/source.jpg,xmlab169/source.jpg,Which part of the body does this image belong to?,chest,en,/content/imgs/imgs/xmlab169/detection.json
+/content/imgs/imgs/xmlab169/source.jpg,xmlab169/source.jpg,Does this image look normal?,no,en,/content/imgs/imgs/xmlab169/detection.json
+/content/imgs/imgs/xmlab169/source.jpg,xmlab169/source.jpg,What is the largest organ in the picture?,lung,en,/content/imgs/imgs/xmlab169/detection.json
+/content/imgs/imgs/xmlab169/source.jpg,xmlab169/source.jpg,What diseases are included in the picture?,atelectasis,en,/content/imgs/imgs/xmlab169/detection.json
+/content/imgs/imgs/xmlab169/source.jpg,xmlab169/source.jpg,Where is/are the abnormality located?,"right lung, lower left",en,/content/imgs/imgs/xmlab169/detection.json
+/content/imgs/imgs/xmlab169/source.jpg,xmlab169/source.jpg,Is the lung healthy?,no,en,/content/imgs/imgs/xmlab169/detection.json
+/content/imgs/imgs/xmlab169/source.jpg,xmlab169/source.jpg,"Which organ is abnormal, heart or lung?",lung,en,/content/imgs/imgs/xmlab169/detection.json
+/content/imgs/imgs/xmlab320/source.jpg,xmlab320/source.jpg,What modality is shown in this image?,x-ray,en,/content/imgs/imgs/xmlab320/detection.json
+/content/imgs/imgs/xmlab320/source.jpg,xmlab320/source.jpg,"Which plane is the image scanned, transverse plane or coronal plane?",coronal plane,en,/content/imgs/imgs/xmlab320/detection.json
+/content/imgs/imgs/xmlab320/source.jpg,xmlab320/source.jpg,Do the organs in the image exist in the abdomen?,no,en,/content/imgs/imgs/xmlab320/detection.json
+/content/imgs/imgs/xmlab320/source.jpg,xmlab320/source.jpg,Where is the abnormality in this image?,heart,en,/content/imgs/imgs/xmlab320/detection.json
+/content/imgs/imgs/xmlab320/source.jpg,xmlab320/source.jpg,Where is the cardiomegaly in this image?,heart,en,/content/imgs/imgs/xmlab320/detection.json
+/content/imgs/imgs/xmlab320/source.jpg,xmlab320/source.jpg,Which organs appear in pairs?,lung,en,/content/imgs/imgs/xmlab320/detection.json
+/content/imgs/imgs/xmlab320/source.jpg,xmlab320/source.jpg,Which organ system is imaged?,chest,en,/content/imgs/imgs/xmlab320/detection.json
+/content/imgs/imgs/xmlab320/source.jpg,xmlab320/source.jpg,What diseases are included in the picture?,cardiomegaly,en,/content/imgs/imgs/xmlab320/detection.json
+/content/imgs/imgs/xmlab320/source.jpg,xmlab320/source.jpg,Is this image normal?,no,en,/content/imgs/imgs/xmlab320/detection.json
+/content/imgs/imgs/xmlab320/source.jpg,xmlab320/source.jpg,Can cardiomegaly be observed on the heart in this picture?,yes,en,/content/imgs/imgs/xmlab320/detection.json
+/content/imgs/imgs/xmlab320/source.jpg,xmlab320/source.jpg,What color does the left lung show in the picture?,black,en,/content/imgs/imgs/xmlab320/detection.json
+/content/imgs/imgs/xmlab320/source.jpg,xmlab320/source.jpg,How many organs are there in this image?,2,en,/content/imgs/imgs/xmlab320/detection.json
+/content/imgs/imgs/xmlab320/source.jpg,xmlab320/source.jpg,What is the function of the main organ in this picture?,breathe,en,/content/imgs/imgs/xmlab320/detection.json
+/content/imgs/imgs/xmlab320/source.jpg,xmlab320/source.jpg,What kind of symptoms will the disease on the heart in this image bring to the patient?,"chest tightness, arrhythmia",en,/content/imgs/imgs/xmlab320/detection.json
+/content/imgs/imgs/xmlab320/source.jpg,xmlab320/source.jpg,Which organs/organ is part of the circulatory system in this image?,heart,en,/content/imgs/imgs/xmlab320/detection.json
+/content/imgs/imgs/xmlab180/source.jpg,xmlab180/source.jpg,How is this picture imaged?,x-ray,zh,/content/imgs/imgs/xmlab180/detection.json
+/content/imgs/imgs/xmlab180/source.jpg,xmlab180/source.jpg,Which part of the body does the area included in the image belong to?,chest,zh,/content/imgs/imgs/xmlab180/detection.json
+/content/imgs/imgs/xmlab180/source.jpg,xmlab180/source.jpg,Does this picture look normal?,no,zh,/content/imgs/imgs/xmlab180/detection.json
+/content/imgs/imgs/xmlab180/source.jpg,xmlab180/source.jpg,What is the largest organ in the picture?,lung,zh,/content/imgs/imgs/xmlab180/detection.json
+/content/imgs/imgs/xmlab180/source.jpg,xmlab180/source.jpg,What diseases are included in the picture?,pulmonary nodules,zh,/content/imgs/imgs/xmlab180/detection.json
+/content/imgs/imgs/xmlab180/source.jpg,xmlab180/source.jpg,Where are the abnormal lesions located?,"right lung, left lung",zh,/content/imgs/imgs/xmlab180/detection.json
+/content/imgs/imgs/xmlab180/source.jpg,xmlab180/source.jpg,Are the lungs abnormal?,yes,zh,/content/imgs/imgs/xmlab180/detection.json
+/content/imgs/imgs/xmlab180/source.jpg,xmlab180/source.jpg,"Which is abnormal, the lungs or the heart?",lung,zh,/content/imgs/imgs/xmlab180/detection.json
+/content/imgs/imgs/xmlab310/source.jpg,xmlab310/source.jpg,"What type of imaging does this image show, an MRI, CT, or X-ray?",x-ray,zh,/content/imgs/imgs/xmlab310/detection.json
+/content/imgs/imgs/xmlab310/source.jpg,xmlab310/source.jpg,In which plane was this image scanned?,coronal plane,zh,/content/imgs/imgs/xmlab310/detection.json
+/content/imgs/imgs/xmlab310/source.jpg,xmlab310/source.jpg,In which part of the body are the organs in the picture located?,chest,zh,/content/imgs/imgs/xmlab310/detection.json
+/content/imgs/imgs/xmlab310/source.jpg,xmlab310/source.jpg,Which lobe of the lung in the picture is normal?,left,zh,/content/imgs/imgs/xmlab310/detection.json
+/content/imgs/imgs/xmlab310/source.jpg,xmlab310/source.jpg,Where is the mass located in the lung?,right lung,zh,/content/imgs/imgs/xmlab310/detection.json
+/content/imgs/imgs/xmlab310/source.jpg,xmlab310/source.jpg,Which organ appears in a pair in the picture?,lung,zh,/content/imgs/imgs/xmlab310/detection.json
+/content/imgs/imgs/xmlab310/source.jpg,xmlab310/source.jpg,What are the main organs in the image?,lung,zh,/content/imgs/imgs/xmlab310/detection.json
+/content/imgs/imgs/xmlab310/source.jpg,xmlab310/source.jpg,What diseases are included in the picture?,lung mass,zh,/content/imgs/imgs/xmlab310/detection.json
+/content/imgs/imgs/xmlab310/source.jpg,xmlab310/source.jpg,What is the disease on the right side of the lung?,lung mass,zh,/content/imgs/imgs/xmlab310/detection.json
+/content/imgs/imgs/xmlab310/source.jpg,xmlab310/source.jpg,"In this image, can a mass be observed in the left lower lung?",no,zh,/content/imgs/imgs/xmlab310/detection.json
+/content/imgs/imgs/xmlab310/source.jpg,xmlab310/source.jpg,What color is the right lung shown in the picture?,black,zh,/content/imgs/imgs/xmlab310/detection.json
+/content/imgs/imgs/xmlab310/source.jpg,xmlab310/source.jpg,How many lungs are shown in the diagram?,2,zh,/content/imgs/imgs/xmlab310/detection.json
+/content/imgs/imgs/xmlab310/source.jpg,xmlab310/source.jpg,What is the function of the major organs in this photo?,breathe,zh,/content/imgs/imgs/xmlab310/detection.json
+/content/imgs/imgs/xmlab310/source.jpg,xmlab310/source.jpg,What symptoms will the disease in the right lung in the picture bring to the patient?,"difficulty breathing, coughing up blood, chest pain",zh,/content/imgs/imgs/xmlab310/detection.json
+/content/imgs/imgs/xmlab310/source.jpg,xmlab310/source.jpg,Which organ in the picture belongs to the respiratory system?,lung,zh,/content/imgs/imgs/xmlab310/detection.json
+/content/imgs/imgs/xmlab321/source.jpg,xmlab321/source.jpg,Is this a CT image?,no,zh,/content/imgs/imgs/xmlab321/detection.json
+/content/imgs/imgs/xmlab321/source.jpg,xmlab321/source.jpg,In which plane was this image scanned?,coronal plane,zh,/content/imgs/imgs/xmlab321/detection.json
+/content/imgs/imgs/xmlab321/source.jpg,xmlab321/source.jpg,Are the organs in the image present in the chest cavity?,yes,zh,/content/imgs/imgs/xmlab321/detection.json
+/content/imgs/imgs/xmlab321/source.jpg,xmlab321/source.jpg,"Which side of the lung is abnormal in the picture, the left or the right?",right,zh,/content/imgs/imgs/xmlab321/detection.json
+/content/imgs/imgs/xmlab321/source.jpg,xmlab321/source.jpg,In which part of the lung is the pulmonary nodule located in the picture?,right lower lung,zh,/content/imgs/imgs/xmlab321/detection.json
+/content/imgs/imgs/xmlab321/source.jpg,xmlab321/source.jpg,Is this image about the neck?,no,zh,/content/imgs/imgs/xmlab321/detection.json
+/content/imgs/imgs/xmlab321/source.jpg,xmlab321/source.jpg,What are the main organs in the image?,lung,zh,/content/imgs/imgs/xmlab321/detection.json
+/content/imgs/imgs/xmlab321/source.jpg,xmlab321/source.jpg,What disease is on the right side of the lung in the picture?,pulmonary nodules,zh,/content/imgs/imgs/xmlab321/detection.json
+/content/imgs/imgs/xmlab321/source.jpg,xmlab321/source.jpg,Do your lungs look abnormal?,yes,zh,/content/imgs/imgs/xmlab321/detection.json
+/content/imgs/imgs/xmlab321/source.jpg,xmlab321/source.jpg,"In this image, can a pulmonary nodule be observed in the upper left lung?",no,zh,/content/imgs/imgs/xmlab321/detection.json
+/content/imgs/imgs/xmlab321/source.jpg,xmlab321/source.jpg,What color is the left lung shown in the picture?,black,zh,/content/imgs/imgs/xmlab321/detection.json
+/content/imgs/imgs/xmlab321/source.jpg,xmlab321/source.jpg,How many lungs are there in the picture?,2,zh,/content/imgs/imgs/xmlab321/detection.json
+/content/imgs/imgs/xmlab321/source.jpg,xmlab321/source.jpg,How harmful would it be to the body to take an image like this?,less,zh,/content/imgs/imgs/xmlab321/detection.json
+/content/imgs/imgs/xmlab321/source.jpg,xmlab321/source.jpg,How to treat the condition located on the lower right side of the lung in the picture?,"drug treatment, surgical treatment",zh,/content/imgs/imgs/xmlab321/detection.json
+/content/imgs/imgs/xmlab321/source.jpg,xmlab321/source.jpg,Which organ in the picture belongs to the respiratory system?,lung,zh,/content/imgs/imgs/xmlab321/detection.json
+/content/imgs/imgs/xmlab366/source.jpg,xmlab366/source.jpg,How is this picture imaged?,x-ray,zh,/content/imgs/imgs/xmlab366/detection.json
+/content/imgs/imgs/xmlab366/source.jpg,xmlab366/source.jpg,Is this the sagittal plane?,no,zh,/content/imgs/imgs/xmlab366/detection.json
+/content/imgs/imgs/xmlab366/source.jpg,xmlab366/source.jpg,Which part of the body does this image belong to?,chest,zh,/content/imgs/imgs/xmlab366/detection.json
+/content/imgs/imgs/xmlab366/source.jpg,xmlab366/source.jpg,Which lobe of the lung in the picture is abnormal?,left,zh,/content/imgs/imgs/xmlab366/detection.json
+/content/imgs/imgs/xmlab366/source.jpg,xmlab366/source.jpg,In which part of the lungs is pneumonia located in the picture?,left lower lung,zh,/content/imgs/imgs/xmlab366/detection.json
+/content/imgs/imgs/xmlab366/source.jpg,xmlab366/source.jpg,What are the major organ systems in the image?,chest,zh,/content/imgs/imgs/xmlab366/detection.json
+/content/imgs/imgs/xmlab366/source.jpg,xmlab366/source.jpg,Is this image about the abdomen?,no,zh,/content/imgs/imgs/xmlab366/detection.json
+/content/imgs/imgs/xmlab366/source.jpg,xmlab366/source.jpg,Is there any abnormality in the patient's left lung?,yes,zh,/content/imgs/imgs/xmlab366/detection.json
+/content/imgs/imgs/xmlab366/source.jpg,xmlab366/source.jpg,Are the lungs healthy?,no,zh,/content/imgs/imgs/xmlab366/detection.json
+/content/imgs/imgs/xmlab366/source.jpg,xmlab366/source.jpg,"In this picture, can pneumonia be observed in the left lower lung?",can,zh,/content/imgs/imgs/xmlab366/detection.json
+/content/imgs/imgs/xmlab366/source.jpg,xmlab366/source.jpg,What color is the right lung shown in the picture?,black,zh,/content/imgs/imgs/xmlab366/detection.json
+/content/imgs/imgs/xmlab366/source.jpg,xmlab366/source.jpg,How many organs are there in the picture?,2,zh,/content/imgs/imgs/xmlab366/detection.json
+/content/imgs/imgs/xmlab366/source.jpg,xmlab366/source.jpg,What could the organ in the center of this picture be used for?,promote blood flow,zh,/content/imgs/imgs/xmlab366/detection.json
+/content/imgs/imgs/xmlab366/source.jpg,xmlab366/source.jpg,Which organ in the picture belongs to the respiratory system?,lung,zh,/content/imgs/imgs/xmlab366/detection.json
+/content/imgs/imgs/xmlab384/source.jpg,xmlab384/source.jpg,Is this an X-ray?,yes,zh,/content/imgs/imgs/xmlab384/detection.json
+/content/imgs/imgs/xmlab384/source.jpg,xmlab384/source.jpg,What is the scan plane of this image?,coronal plane,zh,/content/imgs/imgs/xmlab384/detection.json
+/content/imgs/imgs/xmlab384/source.jpg,xmlab384/source.jpg,In which part of the body are the organs in the picture located?,chest,zh,/content/imgs/imgs/xmlab384/detection.json
+/content/imgs/imgs/xmlab384/source.jpg,xmlab384/source.jpg,Which part of the chest in the picture is abnormal?,heart,zh,/content/imgs/imgs/xmlab384/detection.json
+/content/imgs/imgs/xmlab384/source.jpg,xmlab384/source.jpg,Where is cardiac hypertrophy located in the chest?,heart,zh,/content/imgs/imgs/xmlab384/detection.json
+/content/imgs/imgs/xmlab384/source.jpg,xmlab384/source.jpg,Is this image about the neck?,no,zh,/content/imgs/imgs/xmlab384/detection.json
+/content/imgs/imgs/xmlab384/source.jpg,xmlab384/source.jpg,What are the major organ systems in the image?,chest,zh,/content/imgs/imgs/xmlab384/detection.json
+/content/imgs/imgs/xmlab384/source.jpg,xmlab384/source.jpg,What disease is present in the chest in the picture?,cardiomegaly,zh,/content/imgs/imgs/xmlab384/detection.json
+/content/imgs/imgs/xmlab384/source.jpg,xmlab384/source.jpg,Are the lungs in the picture abnormal?,no,zh,/content/imgs/imgs/xmlab384/detection.json
+/content/imgs/imgs/xmlab384/source.jpg,xmlab384/source.jpg,"In this image, can cardiac hypertrophy be observed?",can,zh,/content/imgs/imgs/xmlab384/detection.json
+/content/imgs/imgs/xmlab384/source.jpg,xmlab384/source.jpg,What color is the left lung shown in the picture?,black,zh,/content/imgs/imgs/xmlab384/detection.json
+/content/imgs/imgs/xmlab384/source.jpg,xmlab384/source.jpg,How many hearts are there in the picture?,1,zh,/content/imgs/imgs/xmlab384/detection.json
+/content/imgs/imgs/xmlab384/source.jpg,xmlab384/source.jpg,What is the function of the main organs in this photo?,breathe,zh,/content/imgs/imgs/xmlab384/detection.json
+/content/imgs/imgs/xmlab384/source.jpg,xmlab384/source.jpg,Which organ in the picture belongs to the circulatory system?,heart,zh,/content/imgs/imgs/xmlab384/detection.json
+/content/imgs/imgs/xmlab389/source.jpg,xmlab389/source.jpg,How was this photo taken?,x-ray,zh,/content/imgs/imgs/xmlab389/detection.json
+/content/imgs/imgs/xmlab389/source.jpg,xmlab389/source.jpg,Is this the sagittal plane?,no,zh,/content/imgs/imgs/xmlab389/detection.json
+/content/imgs/imgs/xmlab389/source.jpg,xmlab389/source.jpg,Are the organs in the image present in the chest cavity?,yes,zh,/content/imgs/imgs/xmlab389/detection.json
+/content/imgs/imgs/xmlab389/source.jpg,xmlab389/source.jpg,Which side of the lung in the picture is abnormal?,right,zh,/content/imgs/imgs/xmlab389/detection.json
+/content/imgs/imgs/xmlab389/source.jpg,xmlab389/source.jpg,In which part of the lung is the fluid located in the picture?,right lower lung,zh,/content/imgs/imgs/xmlab389/detection.json
+/content/imgs/imgs/xmlab389/source.jpg,xmlab389/source.jpg,What are the main organs in the image?,lung,zh,/content/imgs/imgs/xmlab389/detection.json
+/content/imgs/imgs/xmlab389/source.jpg,xmlab389/source.jpg,What organ system is shown in the picture?,chest,zh,/content/imgs/imgs/xmlab389/detection.json
+/content/imgs/imgs/xmlab389/source.jpg,xmlab389/source.jpg,What diseases are included in the picture?,pleural effusion,zh,/content/imgs/imgs/xmlab389/detection.json
+/content/imgs/imgs/xmlab389/source.jpg,xmlab389/source.jpg,What disease is on the lower right side of the lung in the picture?,pleural effusion,zh,/content/imgs/imgs/xmlab389/detection.json
+/content/imgs/imgs/xmlab389/source.jpg,xmlab389/source.jpg,"In this picture, can fluid be observed in the right upper lung?",no,zh,/content/imgs/imgs/xmlab389/detection.json
+/content/imgs/imgs/xmlab389/source.jpg,xmlab389/source.jpg,What color are the lungs in the picture?,black,zh,/content/imgs/imgs/xmlab389/detection.json
+/content/imgs/imgs/xmlab389/source.jpg,xmlab389/source.jpg,How many organs are there in the picture?,2,zh,/content/imgs/imgs/xmlab389/detection.json
+/content/imgs/imgs/xmlab389/source.jpg,xmlab389/source.jpg,What can the black organs in this picture be used for?,breathe,zh,/content/imgs/imgs/xmlab389/detection.json
+/content/imgs/imgs/xmlab389/source.jpg,xmlab389/source.jpg,What symptoms does the disease in the lower right lung in the picture cause to the patient?,"chest tightness, difficulty breathing, chest pain",zh,/content/imgs/imgs/xmlab389/detection.json
+/content/imgs/imgs/xmlab389/source.jpg,xmlab389/source.jpg,Which organ in the picture belongs to the respiratory system?,lung,zh,/content/imgs/imgs/xmlab389/detection.json
